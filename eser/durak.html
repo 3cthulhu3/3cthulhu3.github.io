@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>030 · Durak — Külliyat</title>
+<meta name="description" content="malzeme: music21 korpusundaki altı Bach korali (BWV 66.6, 269, 244.62, 248.12-2, 40.8, 10.7), tekrarlar açılmış; açı ölçü içindeki faz, yarıçap partisyon zamanı, renk perde sınıfı vektörünün beşinci Fourier katsayısının fazı, kalınlık atak yoğunluğu, titreşim tersiyer olmayan gerilim">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&amp;family=IBM+Plex+Mono:wght@400&amp;display=swap" rel="stylesheet">
+<style>
+:root{--wall:#E8E6E1;--ink:#1C1B19;--soft:#5E5A53;--line:#C9C5BC}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--wall);color:var(--ink);font-family:"EB Garamond",Georgia,serif}
+a{color:inherit}
+.top{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:22px clamp(16px,4vw,56px);font-family:"IBM Plex Mono",monospace;font-size:12.5px;letter-spacing:.04em}
+.top a{text-decoration:none}.top a:hover{text-decoration:underline}
+.mono{font-family:"IBM Plex Mono",monospace}
+
+.stage{padding:8px clamp(16px,4vw,56px) 0}
+.frame{width:100%;max-width:1500px;margin:0 auto;overflow:hidden;box-shadow:0 1px 2px rgba(0,0,0,.12),0 12px 40px rgba(0,0,0,.14)}
+.art{width:1800px;height:1260px;transform-origin:0 0}
+.cap{max-width:760px;margin:0 auto;padding:40px clamp(16px,4vw,56px) 24px}
+.cap .no{font-family:"IBM Plex Mono",monospace;font-size:12.5px;color:var(--soft);letter-spacing:.06em}
+.cap h1{font-weight:500;font-size:clamp(30px,4vw,44px);line-height:1.1;margin:8px 0 6px}
+.cap .tur{font-style:italic;font-size:19px;color:var(--soft);margin:0}
+.cap .tez{font-size:21px;line-height:1.45;margin:22px 0 0}
+.full{display:block;margin:14px auto 0;font-family:"IBM Plex Mono",monospace;font-size:12.5px;background:none;border:1px solid var(--line);color:var(--ink);padding:10px 14px;min-height:44px;cursor:pointer}
+.frame.big{overflow:auto;height:auto!important;max-height:85vh}
+.nav{max-width:760px;margin:0 auto;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:24px clamp(16px,4vw,56px) 56px;font-family:"IBM Plex Mono",monospace;font-size:12.5px;border-top:1px solid var(--line)}
+.nav a{text-decoration:none}.nav a:hover{text-decoration:underline}
+.art a{color:#23211E}.art a:hover{color:#000000}
+
+.cap .k{font-family:"IBM Plex Mono",monospace;font-size:11.5px;letter-spacing:.12em;color:var(--soft);margin:34px 0 10px}
+.cap ul{list-style:none;padding:0;margin:0;font-size:17px;line-height:1.7}
+.cap .m{font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.04em;margin-right:8px;white-space:nowrap}
+.cap .b{font-size:19px;line-height:1.5;margin:0 0 12px}
+.obur{max-width:1240px;margin:0 auto;padding:8px clamp(16px,4vw,56px) 40px;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:28px 24px}
+.obur figure{margin:0}.obur img{width:100%;height:auto;display:block;box-shadow:0 1px 2px rgba(0,0,0,.12),0 6px 20px rgba(0,0,0,.10)}
+.obur figcaption{font-family:"IBM Plex Mono",monospace;font-size:12px;color:var(--soft);margin-top:10px;letter-spacing:.04em}
+</style>
+</head>
+<body>
+<header class="top"><a href="../index.html">Külliyat</a><span>030 / 030</span></header>
+<main>
+<div class="stage"><div class="frame" id="frame"><div class="art" id="art">
+<div style="width:1800px;height:1260px;position:relative;overflow:hidden;background:#EAE5DA;color:#23211E;font-family:'IBM Plex Mono',monospace"><img src="../img/482cf723a5155b04848f6b12e59d45b6.svg" alt="BWV 66.6 (f# minör) korali için metrik spiral" style="position:absolute;left:60px;top:60px;width:540px;height:540px;display:block;box-shadow:0 0 0 1px #D6D0C4"><img src="../img/690cc9cb9c60e74efc51e218a628e5f9.svg" alt="BWV 269 (G majör) korali için metrik spiral" style="position:absolute;left:630px;top:60px;width:540px;height:540px;display:block;box-shadow:0 0 0 1px #D6D0C4"><img src="../img/c4a4d5608b5564a5b78c11b0cc26adea.svg" alt="BWV 244.62 (a minör) korali için metrik spiral" style="position:absolute;left:1200px;top:60px;width:540px;height:540px;display:block;box-shadow:0 0 0 1px #D6D0C4"><img src="../img/7640499fdf2e8cd568fca15be6ebb1dc.svg" alt="BWV 248.12-2 (G majör) korali için metrik spiral" style="position:absolute;left:60px;top:630px;width:540px;height:540px;display:block;box-shadow:0 0 0 1px #D6D0C4"><img src="../img/a3e04914186abc14db53fc9e57cd3cc7.svg" alt="BWV 40.8 (f minör) korali için metrik spiral" style="position:absolute;left:630px;top:630px;width:540px;height:540px;display:block;box-shadow:0 0 0 1px #D6D0C4"><img src="../img/b543c889564c5a0695324d7fce2a6c03.svg" alt="BWV 10.7 (g minör) korali için metrik spiral" style="position:absolute;left:1200px;top:630px;width:540px;height:540px;display:block;box-shadow:0 0 0 1px #D6D0C4"><div style="position:absolute;left:60px;top:1204px;width:1680px;display:flex;justify-content:space-between;gap:24px;font-size:13px;letter-spacing:.06em;color:#5F5A52"><span>saat 12 = ölçü başı · bir tur = bir ölçü · nokta = fermata</span><span>renk: beşliler çemberi (φ₅) · titreşim: üçlülerden kurulmamış sonoriteler</span></div></div>
+</div></div>
+<button class="full" id="full" type="button" aria-pressed="false">tam boyutta gör</button></div>
+<div class="cap">
+<div class="no">030 · 1800 × 1260</div>
+<h1>Durak</h1>
+<p class="tur">metrik spiral, altı Bach korali</p>
+<p class="tez">malzeme: music21 korpusundaki altı Bach korali (BWV 66.6, 269, 244.62, 248.12-2, 40.8, 10.7), tekrarlar açılmış; açı ölçü içindeki faz, yarıçap partisyon zamanı, renk perde sınıfı vektörünün beşinci Fourier katsayısının fazı, kalınlık atak yoğunluğu, titreşim tersiyer olmayan gerilim</p>
+<p class="k">OKUMA</p>
+<p class="b">Her koral bir sarmal: açı ölçü içindeki konumu, merkezden uzaklık geçen zamanı veriyor; bir tur bir ölçü. Böylece aynı metrik konumlar aynı yarıçap üzerine düşüyor. Fermatalar sarmalın dışında nokta olarak işaretli. Altı koralin beşinde hepsi tek bir yarıçap üzerinde diziliyor: her cümle ölçünün aynı noktasında bitiyor. 66.6'da altı fermatadan biri bu hizadan çıkıyor.</p>
+<p class="b">Renk, beşliler çemberi üzerindeki konumu gösteriyor. Bir parça başka tona aktarıldığında biçim aynı kalıyor, renkler bir bütün olarak dönüyor. Titreşim yalnızca üçlülerden kurulmamış ya da pürüzlü sonoritelerde beliriyor; gürültünün tohumu parçanın aralık yapısından türetildiği için aktarmayla değişmiyor.</p>
+<p class="k">KÜNYE</p>
+<ul><li><span class="m">BWV 66.6</span>f# minör · 10 ölçü · 51 dilim · 6 fermata · <span class="m">tohum 0d87423e</span></li><li><span class="m">BWV 269</span>G majör · 22 ölçü · 104 dilim · 8 fermata · <span class="m">tohum 075b964a</span></li><li><span class="m">BWV 244.62</span>a minör · 13 ölçü · 87 dilim · 8 fermata · <span class="m">tohum 723d26b5</span></li><li><span class="m">BWV 248.12-2</span>G majör · 13 ölçü · 114 dilim · 8 fermata · <span class="m">tohum 6fe827bc</span></li><li><span class="m">BWV 40.8</span>f minör · 20 ölçü · 124 dilim · 9 fermata · <span class="m">tohum 13c9ede9</span></li><li><span class="m">BWV 10.7</span>g minör · 22 ölçü · 68 dilim · 4 fermata · <span class="m">tohum 46f95ef1</span></li></ul>
+<p class="k">ÖBÜR İKİ İZDÜŞÜM</p>
+<p class="b">Aynı altı koral, iki başka izdüşümle. A, tekrarları yaylarla, öz-benzerliği alttaki üçgende gösteriyor. B, armonik gidişatı (φ₅, φ₃) torusu üzerinde çiziyor; halkalar ölçü başlarını işaretliyor.</p>
+</div>
+<div class="obur"><figure><img src="../img/5ad43c5916fb21a854fede8731453e22.svg" alt="BWV 66.6 form portresi" loading="lazy"><figcaption>BWV 66.6 · A · form portresi</figcaption></figure><figure><img src="../img/8a07f46c4635b645620fede66a2b1edd.svg" alt="BWV 66.6 faz portresi" loading="lazy"><figcaption>BWV 66.6 · B · faz portresi</figcaption></figure><figure><img src="../img/1daf06cd0b0d1c4c8a17cd559f89e8e4.svg" alt="BWV 269 form portresi" loading="lazy"><figcaption>BWV 269 · A · form portresi</figcaption></figure><figure><img src="../img/d0ff61b88b5987f55ac1531fe3abceef.svg" alt="BWV 269 faz portresi" loading="lazy"><figcaption>BWV 269 · B · faz portresi</figcaption></figure><figure><img src="../img/a819d47d568d9ccfcb700adfc4a08b2e.svg" alt="BWV 244.62 form portresi" loading="lazy"><figcaption>BWV 244.62 · A · form portresi</figcaption></figure><figure><img src="../img/8ac7f52edb78ab73b8907e3fc825c43b.svg" alt="BWV 244.62 faz portresi" loading="lazy"><figcaption>BWV 244.62 · B · faz portresi</figcaption></figure><figure><img src="../img/cd9c3b32c96ff01ef95376d075e1cc43.svg" alt="BWV 248.12-2 form portresi" loading="lazy"><figcaption>BWV 248.12-2 · A · form portresi</figcaption></figure><figure><img src="../img/df77cd105024cf6be611f5e500f5fd11.svg" alt="BWV 248.12-2 faz portresi" loading="lazy"><figcaption>BWV 248.12-2 · B · faz portresi</figcaption></figure><figure><img src="../img/214984bc4a9419441c6f3e4057bb25cd.svg" alt="BWV 40.8 form portresi" loading="lazy"><figcaption>BWV 40.8 · A · form portresi</figcaption></figure><figure><img src="../img/d76bd0cb4dddf5f308ee4d619c1464ac.svg" alt="BWV 40.8 faz portresi" loading="lazy"><figcaption>BWV 40.8 · B · faz portresi</figcaption></figure><figure><img src="../img/d54dd5cbc533d974ac711a6b04c65d9e.svg" alt="BWV 10.7 form portresi" loading="lazy"><figcaption>BWV 10.7 · A · form portresi</figcaption></figure><figure><img src="../img/d81e67e9fae80a30b7b7b3fa717acbf7.svg" alt="BWV 10.7 faz portresi" loading="lazy"><figcaption>BWV 10.7 · B · faz portresi</figcaption></figure></div>
+</main>
+<nav class="nav" aria-label="Eserler arasında gezinme"><a href="duzlemsifir.html">← 029 · Düzlem Sıfır</a></nav>
+<script>
+(function(){var f=document.getElementById('frame'),a=document.getElementById('art'),W=1800,H=1260;
+var b=document.getElementById('full'),big=false;
+function fit(){if(big){a.style.transform='none';f.style.height='';return;}var s=Math.min(1,f.clientWidth/W);a.style.transform='scale('+s+')';f.style.height=(H*s)+'px';b.hidden=s>=0.999;}
+b.addEventListener('click',function(){big=!big;f.classList.toggle('big',big);b.setAttribute('aria-pressed',big);b.textContent=big?'sığdır':'tam boyutta gör';fit();});
+fit();addEventListener('resize',fit);})();
+</script>
+</body>
+</html>
