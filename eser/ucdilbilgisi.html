@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>035 · Üç Dilbilgisi — Külliyat</title>
+<meta name="description" content="malzeme: music21 korpusundan Essen koleksiyonunun Han ezgileri (1224) ile eski Alman ve çocuk şarkıları (842), Ryan’s Mammoth Collection’ın 1059 dans ezgisi; her ezgide ardışık iki notanın, son notaya göre derecesi">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&amp;family=IBM+Plex+Mono:wght@400&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&amp;display=swap" rel="stylesheet">
+<style>
+:root{--wall:#E8E6E1;--ink:#1C1B19;--soft:#5E5A53;--line:#C9C5BC}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--wall);color:var(--ink);font-family:"EB Garamond",Georgia,serif}
+a{color:inherit}
+.top{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:22px clamp(16px,4vw,56px);font-family:"IBM Plex Mono",monospace;font-size:12.5px;letter-spacing:.04em}
+.top a{text-decoration:none}.top a:hover{text-decoration:underline}
+.mono{font-family:"IBM Plex Mono",monospace}
+
+.stage{padding:8px clamp(16px,4vw,56px) 0}
+.frame{width:100%;max-width:1640px;margin:0 auto;overflow:hidden;box-shadow:0 1px 2px rgba(0,0,0,.12),0 12px 40px rgba(0,0,0,.14)}
+.art{width:1950px;height:1080px;transform-origin:0 0}
+.cap{max-width:760px;margin:0 auto;padding:40px clamp(16px,4vw,56px) 24px}
+.cap .no{font-family:"IBM Plex Mono",monospace;font-size:12.5px;color:var(--soft);letter-spacing:.06em}
+.cap h1{font-weight:500;font-size:clamp(30px,4vw,44px);line-height:1.1;margin:8px 0 6px}
+.cap .tur{font-style:italic;font-size:19px;color:var(--soft);margin:0}
+.cap .tez{font-size:21px;line-height:1.45;margin:22px 0 0}
+.full{display:block;margin:14px auto 0;font-family:"IBM Plex Mono",monospace;font-size:12.5px;background:none;border:1px solid var(--line);color:var(--ink);padding:10px 14px;min-height:44px;cursor:pointer}
+.frame.big{overflow:auto;height:auto!important;max-height:85vh}
+.nav{max-width:760px;margin:0 auto;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:24px clamp(16px,4vw,56px) 56px;font-family:"IBM Plex Mono",monospace;font-size:12.5px;border-top:1px solid var(--line)}
+.nav a{text-decoration:none}.nav a:hover{text-decoration:underline}
+.art a{color:#23211E}.art a:hover{color:#000000}
+
+.cap .k{font-family:"IBM Plex Mono",monospace;font-size:11.5px;letter-spacing:.12em;color:var(--soft);margin:34px 0 10px}
+.cap ul{list-style:none;padding:0;margin:0;font-size:17px;line-height:1.7}
+.cap .b{font-size:19px;line-height:1.5;margin:0 0 12px}
+</style>
+</head>
+<body>
+<header class="top"><a href="../index.html">Külliyat</a><span>035 / 035</span></header>
+<main>
+<div class="stage"><div class="frame" id="frame"><div class="art" id="art">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1950 1080" width="1950" height="1080" style="display:block" font-family="IBM Plex Mono, monospace">
+<rect width="1950" height="1080" fill="#EAE5DA"/>
+<text x="90" y="118" font-family="Cormorant Garamond, Georgia, serif" font-size="66" font-weight="500" fill="#1C1A18">Üç Dilbilgisi</text>
+<text x="500" y="112" font-family="Cormorant Garamond, Georgia, serif" font-size="23" font-style="italic" fill="#6A645B">bir notadan ötekine: üç halk ezgisi derleminin geçişleri, karar perdesine göre</text>
+<circle cx="340" cy="500" r="222" fill="none" stroke="#1C1A18" stroke-opacity="0.12"/>
+<path d="M340.0,278.0 Q303.5,478.9 147.7,611.0" fill="none" stroke="#A4462A" stroke-width="0.69" stroke-opacity="0.26" stroke-linecap="round"/>
+<path d="M562.0,500.0 Q345.7,478.9 147.7,389.0" fill="none" stroke="#1C1A18" stroke-width="0.69" stroke-opacity="0.26" stroke-linecap="round"/>
+<path d="M532.3,389.0 Q397.6,515.4 451.0,692.3" fill="none" stroke="#A4462A" stroke-width="0.69" stroke-opacity="0.26" stroke-linecap="round"/>
+<path d="M340.0,278.0 Q361.1,494.3 451.0,692.3" fill="none" stroke="#1C1A18" stroke-width="0.72" stroke-opacity="0.26" stroke-linecap="round"/>
+<path d="M562.0,500.0 Q403.3,536.5 451.0,692.3" fill="none" stroke="#1C1A18" stroke-width="0.76" stroke-opacity="0.26" stroke-linecap="round"/>
+<path d="M147.7,611.0 Q266.9,500.0 147.7,389.0" fill="none" stroke="#1C1A18" stroke-width="0.77" stroke-opacity="0.26" stroke-linecap="round"/>
+<path d="M532.3,611.0 Q355.4,484.6 229.0,307.7" fill="none" stroke="#1C1A18" stroke-width="0.80" stroke-opacity="0.26" stroke-linecap="round"/>
+<path d="M532.3,389.0 Q340.0,457.8 147.7,389.0" fill="none" stroke="#A4462A" stroke-width="0.82" stroke-opacity="0.27" stroke-linecap="round"/>
+<path d="M229.0,307.7 Q282.4,484.6 147.7,611.0" fill="none" stroke="#A4462A" stroke-width="0.84" stroke-opacity="0.27" stroke-linecap="round"/>
+<path d="M118.0,500.0 Q261.3,478.9 147.7,389.0" fill="none" stroke="#3F6E8C" stroke-width="0.85" stroke-opacity="0.27" stroke-linecap="round"/>
+<path d="M532.3,611.0 Q418.7,521.1 562.0,500.0" fill="none" stroke="#3F6E8C" stroke-width="0.89" stroke-opacity="0.27" stroke-linecap="round"/>
+<path d="M229.0,307.7 Q282.4,442.4 147.7,389.0" fill="none" stroke="#3F6E8C" stroke-width="1.08" stroke-opacity="0.28" stroke-linecap="round"/>
+<path d="M340.0,278.0 Q376.5,478.9 532.3,611.0" fill="none" stroke="#A4462A" stroke-width="1.09" stroke-opacity="0.29" stroke-linecap="round"/>
+<path d="M118.0,500.0 Q318.9,463.5 451.0,307.7" fill="none" stroke="#A4462A" stroke-width="1.14" stroke-opacity="0.29" stroke-linecap="round"/>
+<path d="M532.3,389.0 Q418.7,478.9 562.0,500.0" fill="none" stroke="#3F6E8C" stroke-width="1.26" stroke-opacity="0.30" stroke-linecap="round"/>
+<path d="M229.0,307.7 Q361.1,463.5 562.0,500.0" fill="none" stroke="#A4462A" stroke-width="1.31" stroke-opacity="0.30" stroke-linecap="round"/>
+<path d="M532.3,389.0 Q397.6,442.4 451.0,307.7" fill="none" stroke="#3F6E8C" stroke-width="1.88" stroke-opacity="0.34" stroke-linecap="round"/>
+<path d="M532.3,611.0 Q397.6,484.6 451.0,307.7" fill="none" stroke="#A4462A" stroke-width="2.06" stroke-opacity="0.36" stroke-linecap="round"/>
+<path d="M532.3,389.0 Q413.1,500.0 532.3,611.0" fill="none" stroke="#1C1A18" stroke-width="2.39" stroke-opacity="0.38" stroke-linecap="round"/>
+<path d="M118.0,500.0 Q276.7,463.5 229.0,307.7" fill="none" stroke="#1C1A18" stroke-width="2.49" stroke-opacity="0.39" stroke-linecap="round"/>
+<path d="M451.0,307.7 Q324.6,442.4 147.7,389.0" fill="none" stroke="#A4462A" stroke-width="2.56" stroke-opacity="0.39" stroke-linecap="round"/>
+<path d="M340.0,278.0 Q318.9,421.3 229.0,307.7" fill="none" stroke="#3F6E8C" stroke-width="2.76" stroke-opacity="0.41" stroke-linecap="round"/>
+<path d="M340.0,278.0 Q297.8,457.8 118.0,500.0" fill="none" stroke="#A4462A" stroke-width="2.81" stroke-opacity="0.41" stroke-linecap="round"/>
+<path d="M340.0,278.0 Q303.5,436.7 147.7,389.0" fill="none" stroke="#1C1A18" stroke-width="2.96" stroke-opacity="0.42" stroke-linecap="round"/>
+<path d="M340.0,278.0 Q361.1,421.3 451.0,307.7" fill="none" stroke="#3F6E8C" stroke-width="3.05" stroke-opacity="0.43" stroke-linecap="round"/>
+<path d="M340.0,278.0 Q382.2,457.8 562.0,500.0" fill="none" stroke="#A4462A" stroke-width="3.93" stroke-opacity="0.49" stroke-linecap="round"/>
+<path d="M451.0,307.7 Q403.3,463.5 562.0,500.0" fill="none" stroke="#1C1A18" stroke-width="4.68" stroke-opacity="0.55" stroke-linecap="round"/>
+<path d="M532.3,389.0 Q355.4,442.4 229.0,307.7" fill="none" stroke="#A4462A" stroke-width="4.73" stroke-opacity="0.55" stroke-linecap="round"/>
+<path d="M229.0,307.7 Q340.0,426.9 451.0,307.7" fill="none" stroke="#1C1A18" stroke-width="6.32" stroke-opacity="0.67" stroke-linecap="round"/>
+<path d="M340.0,278.0 Q376.5,436.7 532.3,389.0" fill="none" stroke="#1C1A18" stroke-width="6.57" stroke-opacity="0.68" stroke-linecap="round"/>
+<circle cx="340.0" cy="278.0" r="39.8" fill="none" stroke="#1C1A18" stroke-width="3.07" stroke-opacity="0.35"/>
+<circle cx="340.0" cy="278.0" r="32.3" fill="#1C1A18"/>
+<text x="340.0" y="234.0" font-size="19" text-anchor="middle" fill="#1C1A18" font-family="Cormorant Garamond, Georgia, serif" font-weight="600">1</text>
+<circle cx="451.0" cy="307.7" r="34.1" fill="none" stroke="#1C1A18" stroke-width="2.47" stroke-opacity="0.35"/>
+<circle cx="451.0" cy="307.7" r="26.9" fill="#1C1A18"/>
+<text x="476.0" y="270.4" font-size="16" text-anchor="middle" fill="#1C1A18" font-family="Cormorant Garamond, Georgia, serif">5</text>
+<circle cx="532.3" cy="389.0" r="28.9" fill="none" stroke="#1C1A18" stroke-width="1.68" stroke-opacity="0.35"/>
+<circle cx="532.3" cy="389.0" r="22.1" fill="#1C1A18"/>
+<text x="575.6" y="370.0" font-size="16" text-anchor="middle" fill="#1C1A18" font-family="Cormorant Garamond, Georgia, serif">2</text>
+<circle cx="562.0" cy="500.0" r="24.8" fill="none" stroke="#1C1A18" stroke-width="1.43" stroke-opacity="0.35"/>
+<circle cx="562.0" cy="500.0" r="18.1" fill="#1C1A18"/>
+<text x="612.0" y="506.0" font-size="16" text-anchor="middle" fill="#1C1A18" font-family="Cormorant Garamond, Georgia, serif">6</text>
+<circle cx="532.3" cy="611.0" r="20.4" fill="none" stroke="#1C1A18" stroke-width="1.32" stroke-opacity="0.35"/>
+<circle cx="532.3" cy="611.0" r="13.8" fill="#1C1A18"/>
+<text x="575.6" y="642.0" font-size="16" text-anchor="middle" fill="#1C1A18" font-family="Cormorant Garamond, Georgia, serif">3</text>
+<circle cx="451.0" cy="692.3" r="4" fill="#EAE5DA" stroke="#1C1A18" stroke-width="1"/>
+<text x="476.0" y="741.6" font-size="16" text-anchor="middle" fill="#6A645B" font-family="Cormorant Garamond, Georgia, serif">7</text>
+<circle cx="340.0" cy="722.0" r="4" fill="#EAE5DA" stroke="#1C1A18" stroke-width="1"/>
+<text x="340.0" y="778.0" font-size="16" text-anchor="middle" fill="#6A645B" font-family="Cormorant Garamond, Georgia, serif">♯4</text>
+<circle cx="229.0" cy="692.3" r="4" fill="#EAE5DA" stroke="#1C1A18" stroke-width="1"/>
+<text x="204.0" y="741.6" font-size="16" text-anchor="middle" fill="#6A645B" font-family="Cormorant Garamond, Georgia, serif">♭2</text>
+<circle cx="147.7" cy="611.0" r="7.1" fill="#1C1A18"/>
+<text x="104.4" y="642.0" font-size="16" text-anchor="middle" fill="#1C1A18" font-family="Cormorant Garamond, Georgia, serif">♭6</text>
+<circle cx="118.0" cy="500.0" r="21.2" fill="none" stroke="#1C1A18" stroke-width="1.22" stroke-opacity="0.35"/>
+<circle cx="118.0" cy="500.0" r="14.6" fill="#1C1A18"/>
+<text x="68.0" y="506.0" font-size="16" text-anchor="middle" fill="#1C1A18" font-family="Cormorant Garamond, Georgia, serif">♭3</text>
+<circle cx="147.7" cy="389.0" r="21.6" fill="none" stroke="#1C1A18" stroke-width="1.25" stroke-opacity="0.35"/>
+<circle cx="147.7" cy="389.0" r="15.0" fill="#1C1A18"/>
+<text x="104.4" y="370.0" font-size="16" text-anchor="middle" fill="#1C1A18" font-family="Cormorant Garamond, Georgia, serif">♭7</text>
+<circle cx="229.0" cy="307.7" r="31.7" fill="none" stroke="#1C1A18" stroke-width="2.08" stroke-opacity="0.35"/>
+<circle cx="229.0" cy="307.7" r="24.6" fill="#1C1A18"/>
+<text x="204.0" y="270.4" font-size="16" text-anchor="middle" fill="#1C1A18" font-family="Cormorant Garamond, Georgia, serif">4</text>
+<text x="340" y="844" text-anchor="middle" font-family="Cormorant Garamond, Georgia, serif" font-size="34" fill="#1C1A18">Han</text>
+<text x="340" y="872" text-anchor="middle" font-family="Cormorant Garamond, Georgia, serif" font-style="italic" font-size="17" fill="#6A645B">Essen koleksiyonu, han1–2 · Çin</text>
+<text x="340" y="906" text-anchor="middle" font-size="13" fill="#6A645B">1224 ezgi · 89.133 geçiş · H = 2.55 bit</text>
+<text x="340" y="928" text-anchor="middle" font-size="13" fill="#6A645B">%2 üstü dereceler: 1 5 2 6 3 ♭3 ♭7 4</text>
+<text x="340" y="950" text-anchor="middle" font-size="13" fill="#1C1A18">tek başına pentatonik: 728 ezgi (%59) · en sık mod: zhi (sol), 311</text>
+<circle cx="975" cy="500" r="222" fill="none" stroke="#1C1A18" stroke-opacity="0.12"/>
+<path d="M975.0,722.0 Q996.1,505.7 1086.0,307.7" fill="none" stroke="#1C1A18" stroke-width="0.70" stroke-opacity="0.26" stroke-linecap="round"/>
+<path d="M864.0,307.7 Q917.4,442.4 782.7,389.0" fill="none" stroke="#3F6E8C" stroke-width="0.70" stroke-opacity="0.26" stroke-linecap="round"/>
+<path d="M1167.3,389.0 Q1053.7,478.9 1197.0,500.0" fill="none" stroke="#3F6E8C" stroke-width="0.72" stroke-opacity="0.26" stroke-linecap="round"/>
+<path d="M753.0,500.0 Q896.3,478.9 782.7,389.0" fill="none" stroke="#3F6E8C" stroke-width="0.73" stroke-opacity="0.26" stroke-linecap="round"/>
+<path d="M1167.3,389.0 Q975.0,457.8 782.7,389.0" fill="none" stroke="#A4462A" stroke-width="0.75" stroke-opacity="0.26" stroke-linecap="round"/>
+<path d="M1167.3,611.0 Q1053.7,521.1 1197.0,500.0" fill="none" stroke="#3F6E8C" stroke-width="0.75" stroke-opacity="0.26" stroke-linecap="round"/>
+<path d="M864.0,307.7 Q917.4,484.6 782.7,611.0" fill="none" stroke="#A4462A" stroke-width="0.76" stroke-opacity="0.26" stroke-linecap="round"/>
+<path d="M1167.3,389.0 Q1032.6,515.4 1086.0,692.3" fill="none" stroke="#A4462A" stroke-width="0.78" stroke-opacity="0.26" stroke-linecap="round"/>
+<path d="M975.0,278.0 Q938.5,478.9 782.7,611.0" fill="none" stroke="#A4462A" stroke-width="0.80" stroke-opacity="0.26" stroke-linecap="round"/>
+<path d="M753.0,500.0 Q896.3,521.1 782.7,611.0" fill="none" stroke="#3F6E8C" stroke-width="0.81" stroke-opacity="0.27" stroke-linecap="round"/>
+<path d="M782.7,389.0 Q959.6,515.4 1086.0,692.3" fill="none" stroke="#1C1A18" stroke-width="0.83" stroke-opacity="0.27" stroke-linecap="round"/>
+<path d="M864.0,307.7 Q996.1,463.5 1197.0,500.0" fill="none" stroke="#A4462A" stroke-width="0.85" stroke-opacity="0.27" stroke-linecap="round"/>
+<path d="M1086.0,307.7 Q1017.2,500.0 1086.0,692.3" fill="none" stroke="#A4462A" stroke-width="0.87" stroke-opacity="0.27" stroke-linecap="round"/>
+<path d="M782.7,611.0 Q901.9,500.0 782.7,389.0" fill="none" stroke="#1C1A18" stroke-width="0.90" stroke-opacity="0.27" stroke-linecap="round"/>
+<path d="M864.0,692.3 Q911.7,536.5 753.0,500.0" fill="none" stroke="#1C1A18" stroke-width="0.93" stroke-opacity="0.27" stroke-linecap="round"/>
+<path d="M975.0,278.0 Q953.9,494.3 864.0,692.3" fill="none" stroke="#1C1A18" stroke-width="1.00" stroke-opacity="0.28" stroke-linecap="round"/>
+<path d="M753.0,500.0 Q969.3,521.1 1167.3,611.0" fill="none" stroke="#1C1A18" stroke-width="1.00" stroke-opacity="0.28" stroke-linecap="round"/>
+<path d="M753.0,500.0 Q953.9,463.5 1086.0,307.7" fill="none" stroke="#A4462A" stroke-width="1.09" stroke-opacity="0.29" stroke-linecap="round"/>
+<path d="M975.0,278.0 Q1017.2,457.8 1197.0,500.0" fill="none" stroke="#A4462A" stroke-width="1.12" stroke-opacity="0.29" stroke-linecap="round"/>
+<path d="M1086.0,307.7 Q959.6,442.4 782.7,389.0" fill="none" stroke="#A4462A" stroke-width="1.19" stroke-opacity="0.29" stroke-linecap="round"/>
+<path d="M1197.0,500.0 Q980.7,478.9 782.7,389.0" fill="none" stroke="#1C1A18" stroke-width="1.27" stroke-opacity="0.30" stroke-linecap="round"/>
+<path d="M1086.0,307.7 Q959.6,484.6 782.7,611.0" fill="none" stroke="#1C1A18" stroke-width="1.33" stroke-opacity="0.30" stroke-linecap="round"/>
+<path d="M1197.0,500.0 Q1038.3,536.5 1086.0,692.3" fill="none" stroke="#1C1A18" stroke-width="1.34" stroke-opacity="0.30" stroke-linecap="round"/>
+<path d="M1167.3,389.0 Q1032.6,442.4 1086.0,307.7" fill="none" stroke="#3F6E8C" stroke-width="1.37" stroke-opacity="0.31" stroke-linecap="round"/>
+<path d="M975.0,278.0 Q953.9,421.3 864.0,307.7" fill="none" stroke="#3F6E8C" stroke-width="1.38" stroke-opacity="0.31" stroke-linecap="round"/>
+<path d="M975.0,278.0 Q932.8,457.8 753.0,500.0" fill="none" stroke="#A4462A" stroke-width="1.63" stroke-opacity="0.32" stroke-linecap="round"/>
+<path d="M1167.3,389.0 Q990.4,442.4 864.0,307.7" fill="none" stroke="#A4462A" stroke-width="1.65" stroke-opacity="0.33" stroke-linecap="round"/>
+<path d="M975.0,278.0 Q938.5,436.7 782.7,389.0" fill="none" stroke="#1C1A18" stroke-width="1.76" stroke-opacity="0.33" stroke-linecap="round"/>
+<path d="M1167.3,389.0 Q969.3,478.9 753.0,500.0" fill="none" stroke="#1C1A18" stroke-width="2.05" stroke-opacity="0.36" stroke-linecap="round"/>
+<path d="M975.0,278.0 Q1011.5,478.9 1167.3,611.0" fill="none" stroke="#A4462A" stroke-width="2.34" stroke-opacity="0.38" stroke-linecap="round"/>
+<path d="M975.0,278.0 Q996.1,494.3 1086.0,692.3" fill="none" stroke="#1C1A18" stroke-width="2.34" stroke-opacity="0.38" stroke-linecap="round"/>
+<path d="M1167.3,611.0 Q1032.6,484.6 1086.0,307.7" fill="none" stroke="#A4462A" stroke-width="2.49" stroke-opacity="0.39" stroke-linecap="round"/>
+<path d="M975.0,278.0 Q996.1,421.3 1086.0,307.7" fill="none" stroke="#3F6E8C" stroke-width="2.75" stroke-opacity="0.41" stroke-linecap="round"/>
+<path d="M753.0,500.0 Q911.7,463.5 864.0,307.7" fill="none" stroke="#1C1A18" stroke-width="2.81" stroke-opacity="0.41" stroke-linecap="round"/>
+<path d="M1086.0,307.7 Q1038.3,463.5 1197.0,500.0" fill="none" stroke="#1C1A18" stroke-width="3.34" stroke-opacity="0.45" stroke-linecap="round"/>
+<path d="M1167.3,611.0 Q990.4,484.6 864.0,307.7" fill="none" stroke="#1C1A18" stroke-width="3.70" stroke-opacity="0.48" stroke-linecap="round"/>
+<path d="M1167.3,389.0 Q1048.1,500.0 1167.3,611.0" fill="none" stroke="#1C1A18" stroke-width="4.08" stroke-opacity="0.50" stroke-linecap="round"/>
+<path d="M864.0,307.7 Q975.0,426.9 1086.0,307.7" fill="none" stroke="#1C1A18" stroke-width="4.91" stroke-opacity="0.56" stroke-linecap="round"/>
+<path d="M975.0,278.0 Q1011.5,436.7 1167.3,389.0" fill="none" stroke="#1C1A18" stroke-width="5.85" stroke-opacity="0.63" stroke-linecap="round"/>
+<circle cx="975.0" cy="278.0" r="36.8" fill="none" stroke="#1C1A18" stroke-width="3.43" stroke-opacity="0.35"/>
+<circle cx="975.0" cy="278.0" r="29.1" fill="#1C1A18"/>
+<text x="975.0" y="234.0" font-size="19" text-anchor="middle" fill="#1C1A18" font-family="Cormorant Garamond, Georgia, serif" font-weight="600">1</text>
+<circle cx="1086.0" cy="307.7" r="34.6" fill="none" stroke="#1C1A18" stroke-width="3.59" stroke-opacity="0.35"/>
+<circle cx="1086.0" cy="307.7" r="26.8" fill="#1C1A18"/>
+<text x="1111.0" y="270.4" font-size="16" text-anchor="middle" fill="#1C1A18" font-family="Cormorant Garamond, Georgia, serif">5</text>
+<circle cx="1167.3" cy="389.0" r="29.7" fill="none" stroke="#1C1A18" stroke-width="2.00" stroke-opacity="0.35"/>
+<circle cx="1167.3" cy="389.0" r="22.7" fill="#1C1A18"/>
+<text x="1210.6" y="370.0" font-size="16" text-anchor="middle" fill="#1C1A18" font-family="Cormorant Garamond, Georgia, serif">2</text>
+<circle cx="1197.0" cy="500.0" r="21.9" fill="none" stroke="#1C1A18" stroke-width="1.34" stroke-opacity="0.35"/>
+<circle cx="1197.0" cy="500.0" r="15.3" fill="#1C1A18"/>
+<text x="1247.0" y="506.0" font-size="16" text-anchor="middle" fill="#1C1A18" font-family="Cormorant Garamond, Georgia, serif">6</text>
+<circle cx="1167.3" cy="611.0" r="27.3" fill="none" stroke="#1C1A18" stroke-width="1.83" stroke-opacity="0.35"/>
+<circle cx="1167.3" cy="611.0" r="20.4" fill="#1C1A18"/>
+<text x="1210.6" y="642.0" font-size="16" text-anchor="middle" fill="#1C1A18" font-family="Cormorant Garamond, Georgia, serif">3</text>
+<circle cx="1086.0" cy="692.3" r="19.0" fill="none" stroke="#1C1A18" stroke-width="1.12" stroke-opacity="0.35"/>
+<circle cx="1086.0" cy="692.3" r="12.5" fill="#1C1A18"/>
+<text x="1111.0" y="741.6" font-size="16" text-anchor="middle" fill="#1C1A18" font-family="Cormorant Garamond, Georgia, serif">7</text>
+<circle cx="975.0" cy="722.0" r="4" fill="#EAE5DA" stroke="#1C1A18" stroke-width="1"/>
+<text x="975.0" y="778.0" font-size="16" text-anchor="middle" fill="#6A645B" font-family="Cormorant Garamond, Georgia, serif">♯4</text>
+<circle cx="864.0" cy="692.3" r="7.6" fill="#1C1A18"/>
+<text x="839.0" y="741.6" font-size="16" text-anchor="middle" fill="#1C1A18" font-family="Cormorant Garamond, Georgia, serif">♭2</text>
+<circle cx="782.7" cy="611.0" r="17.1" fill="none" stroke="#1C1A18" stroke-width="1.11" stroke-opacity="0.35"/>
+<circle cx="782.7" cy="611.0" r="10.5" fill="#1C1A18"/>
+<text x="739.4" y="642.0" font-size="16" text-anchor="middle" fill="#1C1A18" font-family="Cormorant Garamond, Georgia, serif">♭6</text>
+<circle cx="753.0" cy="500.0" r="22.9" fill="none" stroke="#1C1A18" stroke-width="1.35" stroke-opacity="0.35"/>
+<circle cx="753.0" cy="500.0" r="16.3" fill="#1C1A18"/>
+<text x="703.0" y="506.0" font-size="16" text-anchor="middle" fill="#1C1A18" font-family="Cormorant Garamond, Georgia, serif">♭3</text>
+<circle cx="782.7" cy="389.0" r="20.2" fill="none" stroke="#1C1A18" stroke-width="1.09" stroke-opacity="0.35"/>
+<circle cx="782.7" cy="389.0" r="13.7" fill="#1C1A18"/>
+<text x="739.4" y="370.0" font-size="16" text-anchor="middle" fill="#1C1A18" font-family="Cormorant Garamond, Georgia, serif">♭7</text>
+<circle cx="864.0" cy="307.7" r="29.2" fill="none" stroke="#1C1A18" stroke-width="2.06" stroke-opacity="0.35"/>
+<circle cx="864.0" cy="307.7" r="22.2" fill="#1C1A18"/>
+<text x="839.0" y="270.4" font-size="16" text-anchor="middle" fill="#1C1A18" font-family="Cormorant Garamond, Georgia, serif">4</text>
+<text x="975" y="844" text-anchor="middle" font-family="Cormorant Garamond, Georgia, serif" font-size="34" fill="#1C1A18">Alman</text>
+<text x="975" y="872" text-anchor="middle" font-family="Cormorant Garamond, Georgia, serif" font-style="italic" font-size="17" fill="#6A645B">Essen koleksiyonu, altdeu10–20, kinder0</text>
+<text x="975" y="906" text-anchor="middle" font-size="13" fill="#6A645B">842 ezgi · 38.204 geçiş · H = 2.61 bit</text>
+<text x="975" y="928" text-anchor="middle" font-size="13" fill="#6A645B">%2 üstü dereceler: 1 5 2 6 3 7 ♭3 ♭7 4</text>
+<text x="975" y="950" text-anchor="middle" font-size="13" fill="#1C1A18">tek başına pentatonik: 38 ezgi (%4,5)</text>
+<circle cx="1610" cy="500" r="222" fill="none" stroke="#1C1A18" stroke-opacity="0.12"/>
+<path d="M1610.0,722.0 Q1652.2,542.2 1832.0,500.0" fill="none" stroke="#A4462A" stroke-width="0.68" stroke-opacity="0.26" stroke-linecap="round"/>
+<path d="M1417.7,611.0 Q1615.7,521.1 1832.0,500.0" fill="none" stroke="#1C1A18" stroke-width="0.70" stroke-opacity="0.26" stroke-linecap="round"/>
+<path d="M1499.0,307.7 Q1610.0,500.0 1721.0,692.3" fill="none" stroke="#8E8A80" stroke-width="0.71" stroke-opacity="0.26" stroke-linecap="round"/>
+<path d="M1499.0,692.3 Q1625.4,515.4 1802.3,389.0" fill="none" stroke="#1C1A18" stroke-width="0.72" stroke-opacity="0.26" stroke-linecap="round"/>
+<path d="M1499.0,692.3 Q1552.4,557.6 1417.7,611.0" fill="none" stroke="#3F6E8C" stroke-width="0.72" stroke-opacity="0.26" stroke-linecap="round"/>
+<path d="M1499.0,307.7 Q1588.9,505.7 1610.0,722.0" fill="none" stroke="#1C1A18" stroke-width="0.73" stroke-opacity="0.26" stroke-linecap="round"/>
+<path d="M1388.0,500.0 Q1531.3,521.1 1417.7,611.0" fill="none" stroke="#3F6E8C" stroke-width="0.73" stroke-opacity="0.26" stroke-linecap="round"/>
+<path d="M1499.0,692.3 Q1546.7,536.5 1388.0,500.0" fill="none" stroke="#1C1A18" stroke-width="0.78" stroke-opacity="0.26" stroke-linecap="round"/>
+<path d="M1499.0,692.3 Q1567.8,500.0 1499.0,307.7" fill="none" stroke="#A4462A" stroke-width="0.80" stroke-opacity="0.26" stroke-linecap="round"/>
+<path d="M1388.0,500.0 Q1531.3,478.9 1417.7,389.0" fill="none" stroke="#3F6E8C" stroke-width="0.84" stroke-opacity="0.27" stroke-linecap="round"/>
+<path d="M1610.0,278.0 Q1573.5,478.9 1417.7,611.0" fill="none" stroke="#A4462A" stroke-width="0.85" stroke-opacity="0.27" stroke-linecap="round"/>
+<path d="M1499.0,307.7 Q1552.4,484.6 1417.7,611.0" fill="none" stroke="#A4462A" stroke-width="0.85" stroke-opacity="0.27" stroke-linecap="round"/>
+<path d="M1610.0,278.0 Q1588.9,494.3 1499.0,692.3" fill="none" stroke="#1C1A18" stroke-width="0.86" stroke-opacity="0.27" stroke-linecap="round"/>
+<path d="M1802.3,611.0 Q1688.7,521.1 1832.0,500.0" fill="none" stroke="#3F6E8C" stroke-width="0.88" stroke-opacity="0.27" stroke-linecap="round"/>
+<path d="M1721.0,307.7 Q1594.6,484.6 1417.7,611.0" fill="none" stroke="#1C1A18" stroke-width="0.90" stroke-opacity="0.27" stroke-linecap="round"/>
+<path d="M1417.7,611.0 Q1536.9,500.0 1417.7,389.0" fill="none" stroke="#1C1A18" stroke-width="0.91" stroke-opacity="0.27" stroke-linecap="round"/>
+<path d="M1499.0,307.7 Q1552.4,442.4 1417.7,389.0" fill="none" stroke="#3F6E8C" stroke-width="0.96" stroke-opacity="0.28" stroke-linecap="round"/>
+<path d="M1802.3,389.0 Q1688.7,478.9 1832.0,500.0" fill="none" stroke="#3F6E8C" stroke-width="0.97" stroke-opacity="0.28" stroke-linecap="round"/>
+<path d="M1388.0,500.0 Q1588.9,463.5 1721.0,307.7" fill="none" stroke="#A4462A" stroke-width="1.00" stroke-opacity="0.28" stroke-linecap="round"/>
+<path d="M1610.0,722.0 Q1631.1,505.7 1721.0,307.7" fill="none" stroke="#1C1A18" stroke-width="1.03" stroke-opacity="0.28" stroke-linecap="round"/>
+<path d="M1832.0,500.0 Q1615.7,478.9 1417.7,389.0" fill="none" stroke="#1C1A18" stroke-width="1.10" stroke-opacity="0.29" stroke-linecap="round"/>
+<path d="M1802.3,389.0 Q1610.0,457.8 1417.7,389.0" fill="none" stroke="#A4462A" stroke-width="1.13" stroke-opacity="0.29" stroke-linecap="round"/>
+<path d="M1610.0,278.0 Q1588.9,421.3 1499.0,307.7" fill="none" stroke="#3F6E8C" stroke-width="1.15" stroke-opacity="0.29" stroke-linecap="round"/>
+<path d="M1610.0,278.0 Q1567.8,457.8 1388.0,500.0" fill="none" stroke="#A4462A" stroke-width="1.21" stroke-opacity="0.29" stroke-linecap="round"/>
+<path d="M1802.3,389.0 Q1604.3,478.9 1388.0,500.0" fill="none" stroke="#1C1A18" stroke-width="1.23" stroke-opacity="0.30" stroke-linecap="round"/>
+<path d="M1721.0,307.7 Q1594.6,442.4 1417.7,389.0" fill="none" stroke="#A4462A" stroke-width="1.24" stroke-opacity="0.30" stroke-linecap="round"/>
+<path d="M1388.0,500.0 Q1546.7,463.5 1499.0,307.7" fill="none" stroke="#1C1A18" stroke-width="1.31" stroke-opacity="0.30" stroke-linecap="round"/>
+<path d="M1802.3,389.0 Q1667.6,442.4 1721.0,307.7" fill="none" stroke="#3F6E8C" stroke-width="1.40" stroke-opacity="0.31" stroke-linecap="round"/>
+<path d="M1721.0,307.7 Q1652.2,500.0 1721.0,692.3" fill="none" stroke="#A4462A" stroke-width="1.51" stroke-opacity="0.32" stroke-linecap="round"/>
+<path d="M1610.0,278.0 Q1573.5,436.7 1417.7,389.0" fill="none" stroke="#1C1A18" stroke-width="1.57" stroke-opacity="0.32" stroke-linecap="round"/>
+<path d="M1499.0,307.7 Q1631.1,463.5 1832.0,500.0" fill="none" stroke="#A4462A" stroke-width="1.66" stroke-opacity="0.33" stroke-linecap="round"/>
+<path d="M1802.3,389.0 Q1667.6,515.4 1721.0,692.3" fill="none" stroke="#A4462A" stroke-width="1.89" stroke-opacity="0.34" stroke-linecap="round"/>
+<path d="M1832.0,500.0 Q1673.3,536.5 1721.0,692.3" fill="none" stroke="#1C1A18" stroke-width="2.00" stroke-opacity="0.35" stroke-linecap="round"/>
+<path d="M1802.3,389.0 Q1625.4,442.4 1499.0,307.7" fill="none" stroke="#A4462A" stroke-width="2.23" stroke-opacity="0.37" stroke-linecap="round"/>
+<path d="M1610.0,278.0 Q1652.2,457.8 1832.0,500.0" fill="none" stroke="#A4462A" stroke-width="2.55" stroke-opacity="0.39" stroke-linecap="round"/>
+<path d="M1499.0,307.7 Q1610.0,426.9 1721.0,307.7" fill="none" stroke="#1C1A18" stroke-width="3.24" stroke-opacity="0.44" stroke-linecap="round"/>
+<path d="M1802.3,611.0 Q1625.4,484.6 1499.0,307.7" fill="none" stroke="#1C1A18" stroke-width="3.46" stroke-opacity="0.46" stroke-linecap="round"/>
+<path d="M1802.3,389.0 Q1683.1,500.0 1802.3,611.0" fill="none" stroke="#1C1A18" stroke-width="3.80" stroke-opacity="0.48" stroke-linecap="round"/>
+<path d="M1610.0,278.0 Q1631.1,421.3 1721.0,307.7" fill="none" stroke="#3F6E8C" stroke-width="4.00" stroke-opacity="0.50" stroke-linecap="round"/>
+<path d="M1721.0,307.7 Q1673.3,463.5 1832.0,500.0" fill="none" stroke="#1C1A18" stroke-width="4.01" stroke-opacity="0.50" stroke-linecap="round"/>
+<path d="M1802.3,611.0 Q1667.6,484.6 1721.0,307.7" fill="none" stroke="#A4462A" stroke-width="4.09" stroke-opacity="0.50" stroke-linecap="round"/>
+<path d="M1610.0,278.0 Q1631.1,494.3 1721.0,692.3" fill="none" stroke="#1C1A18" stroke-width="4.09" stroke-opacity="0.50" stroke-linecap="round"/>
+<path d="M1610.0,278.0 Q1646.5,478.9 1802.3,611.0" fill="none" stroke="#A4462A" stroke-width="4.55" stroke-opacity="0.54" stroke-linecap="round"/>
+<path d="M1610.0,278.0 Q1646.5,436.7 1802.3,389.0" fill="none" stroke="#1C1A18" stroke-width="4.97" stroke-opacity="0.57" stroke-linecap="round"/>
+<circle cx="1610.0" cy="278.0" r="36.4" fill="none" stroke="#1C1A18" stroke-width="2.40" stroke-opacity="0.35"/>
+<circle cx="1610.0" cy="278.0" r="29.2" fill="#1C1A18"/>
+<text x="1610.0" y="234.0" font-size="19" text-anchor="middle" fill="#1C1A18" font-family="Cormorant Garamond, Georgia, serif" font-weight="600">1</text>
+<circle cx="1721.0" cy="307.7" r="31.7" fill="none" stroke="#1C1A18" stroke-width="1.64" stroke-opacity="0.35"/>
+<circle cx="1721.0" cy="307.7" r="24.8" fill="#1C1A18"/>
+<text x="1746.0" y="270.4" font-size="16" text-anchor="middle" fill="#1C1A18" font-family="Cormorant Garamond, Georgia, serif">5</text>
+<circle cx="1802.3" cy="389.0" r="28.8" fill="none" stroke="#1C1A18" stroke-width="1.40" stroke-opacity="0.35"/>
+<circle cx="1802.3" cy="389.0" r="22.1" fill="#1C1A18"/>
+<text x="1845.6" y="370.0" font-size="16" text-anchor="middle" fill="#1C1A18" font-family="Cormorant Garamond, Georgia, serif">2</text>
+<circle cx="1832.0" cy="500.0" r="25.2" fill="none" stroke="#1C1A18" stroke-width="1.19" stroke-opacity="0.35"/>
+<circle cx="1832.0" cy="500.0" r="18.6" fill="#1C1A18"/>
+<text x="1882.0" y="506.0" font-size="16" text-anchor="middle" fill="#1C1A18" font-family="Cormorant Garamond, Georgia, serif">6</text>
+<circle cx="1802.3" cy="611.0" r="28.4" fill="none" stroke="#1C1A18" stroke-width="1.17" stroke-opacity="0.35"/>
+<circle cx="1802.3" cy="611.0" r="21.8" fill="#1C1A18"/>
+<text x="1845.6" y="642.0" font-size="16" text-anchor="middle" fill="#1C1A18" font-family="Cormorant Garamond, Georgia, serif">3</text>
+<circle cx="1721.0" cy="692.3" r="16.2" fill="#1C1A18"/>
+<text x="1746.0" y="741.6" font-size="16" text-anchor="middle" fill="#1C1A18" font-family="Cormorant Garamond, Georgia, serif">7</text>
+<circle cx="1610.0" cy="722.0" r="7.7" fill="#1C1A18"/>
+<text x="1610.0" y="778.0" font-size="16" text-anchor="middle" fill="#1C1A18" font-family="Cormorant Garamond, Georgia, serif">♯4</text>
+<circle cx="1499.0" cy="692.3" r="8.9" fill="#1C1A18"/>
+<text x="1474.0" y="741.6" font-size="16" text-anchor="middle" fill="#1C1A18" font-family="Cormorant Garamond, Georgia, serif">♭2</text>
+<circle cx="1417.7" cy="611.0" r="10.1" fill="#1C1A18"/>
+<text x="1374.4" y="642.0" font-size="16" text-anchor="middle" fill="#1C1A18" font-family="Cormorant Garamond, Georgia, serif">♭6</text>
+<circle cx="1388.0" cy="500.0" r="19.5" fill="none" stroke="#1C1A18" stroke-width="1.11" stroke-opacity="0.35"/>
+<circle cx="1388.0" cy="500.0" r="12.9" fill="#1C1A18"/>
+<text x="1338.0" y="506.0" font-size="16" text-anchor="middle" fill="#1C1A18" font-family="Cormorant Garamond, Georgia, serif">♭3</text>
+<circle cx="1417.7" cy="389.0" r="20.7" fill="none" stroke="#1C1A18" stroke-width="1.16" stroke-opacity="0.35"/>
+<circle cx="1417.7" cy="389.0" r="14.2" fill="#1C1A18"/>
+<text x="1374.4" y="370.0" font-size="16" text-anchor="middle" fill="#1C1A18" font-family="Cormorant Garamond, Georgia, serif">♭7</text>
+<circle cx="1499.0" cy="307.7" r="26.5" fill="none" stroke="#1C1A18" stroke-width="1.21" stroke-opacity="0.35"/>
+<circle cx="1499.0" cy="307.7" r="19.9" fill="#1C1A18"/>
+<text x="1474.0" y="270.4" font-size="16" text-anchor="middle" fill="#1C1A18" font-family="Cormorant Garamond, Georgia, serif">4</text>
+<text x="1610" y="844" text-anchor="middle" font-family="Cormorant Garamond, Georgia, serif" font-size="34" fill="#1C1A18">Ryan's Mammoth</text>
+<text x="1610" y="872" text-anchor="middle" font-family="Cormorant Garamond, Georgia, serif" font-style="italic" font-size="17" fill="#6A645B">Boston, 1883 · İrlanda, İskoç, Amerikan dans ezgileri</text>
+<text x="1610" y="906" text-anchor="middle" font-size="13" fill="#6A645B">1059 ezgi · 119.888 geçiş · H = 2.78 bit</text>
+<text x="1610" y="928" text-anchor="middle" font-size="13" fill="#6A645B">%2 üstü dereceler: 1 5 2 6 3 7 ♭3 ♭7 4</text>
+<text x="1610" y="950" text-anchor="middle" font-size="13" fill="#1C1A18">tek başına pentatonik: 1 ezgi (%0,1)</text>
+<line x1="90" y1="1034" x2="124" y2="1034" stroke="#1C1A18" stroke-width="4" stroke-linecap="round"/>
+<text x="136" y="1039" font-size="13" fill="#6A645B">adım (1–2 yarım ses)</text>
+<line x1="380" y1="1034" x2="414" y2="1034" stroke="#A4462A" stroke-width="4" stroke-linecap="round"/>
+<text x="426" y="1039" font-size="13" fill="#6A645B">üçlü (3–4)</text>
+<line x1="670" y1="1034" x2="704" y2="1034" stroke="#3F6E8C" stroke-width="4" stroke-linecap="round"/>
+<text x="716" y="1039" font-size="13" fill="#6A645B">dörtlü / beşli (5)</text>
+<line x1="960" y1="1034" x2="994" y2="1034" stroke="#8E8A80" stroke-width="4" stroke-linecap="round"/>
+<text x="1006" y="1039" font-size="13" fill="#6A645B">tritonus (6)</text>
+<text x="1860" y="1039" text-anchor="end" font-size="13" fill="#6A645B">düğüm alanı: süre · halka: aynı notanın tekrarı · beşliler çemberi sırası</text>
+</svg>
+</div></div>
+<button class="full" id="full" type="button" aria-pressed="false">tam boyutta gör</button></div>
+<div class="cap">
+<div class="no">035 · 1950 × 1080</div>
+<h1>Üç Dilbilgisi</h1>
+<p class="tur">melodik geçiş grafı, üç halk ezgisi derlemi</p>
+<p class="tez">malzeme: music21 korpusundan Essen koleksiyonunun Han ezgileri (1224) ile eski Alman ve çocuk şarkıları (842), Ryan’s Mammoth Collection’ın 1059 dans ezgisi; her ezgide ardışık iki notanın, son notaya göre derecesi</p>
+<p class="k">OKUMA</p>
+<p class="b">On iki derece beşliler çemberi sırasıyla dizili. Bu sırada pentatonik dizi beş, diyatonik dizi yedi komşu düğümlük bir yay olur. Han grafında ♭2, ♯4 ve 7 neredeyse boş.</p>
+<p class="b">Yine de Han yayı beşte kalmıyor. Ezgilerin %59’u tek başına pentatonik, ama farklı modlarda bitiyorlar. En sık mod zhi (sol’de biten, 311 ezgi) karar perdesine göre 1–2–4–5–6 dizisini, yu (la’da biten, 161) 1–♭3–4–5–♭7 dizisini getiriyor. Grafik, beş pentatonik modun üst üste binmiş hâli.</p>
+<p class="b">Ryan’s ezgileri en öngörülemez olanı (koşullu entropi 2,78 bit) ve notayı en az tekrarlayanı (%9). Alman ezgileri en çok adımla (%54) ve tekrarla (%22) ilerliyor.</p>
+<p class="k">KÜNYE</p>
+<ul><li>Han: 1224 ezgi · 89.133 geçiş · H = 2,55 bit</li><li>Alman: 842 ezgi · 38.204 geçiş · H = 2,61 bit</li><li>Ryan’s: 1059 ezgi · 119.888 geçiş · H = 2,78 bit</li><li>karar perdesi = son nota (postülat) · pentatonik: perde sınıfı kümesi bir pentatonik dizinin altkümesi</li></ul>
+</div>
+</main>
+<nav class="nav" aria-label="Eserler arasında gezinme"><a href="sonagram.html">← 034 · Sonagram</a></nav>
+<script>
+(function(){var f=document.getElementById('frame'),a=document.getElementById('art'),W=1950,H=1080;
+var b=document.getElementById('full'),big=false;
+function fit(){if(big){a.style.transform='none';f.style.height='';return;}var s=Math.min(1,f.clientWidth/W);a.style.transform='scale('+s+')';f.style.height=(H*s)+'px';b.hidden=s>=0.999;}
+b.addEventListener('click',function(){big=!big;f.classList.toggle('big',big);b.setAttribute('aria-pressed',big);b.textContent=big?'sığdır':'tam boyutta gör';fit();});
+fit();addEventListener('resize',fit);})();
+</script>
+</body>
+</html>
