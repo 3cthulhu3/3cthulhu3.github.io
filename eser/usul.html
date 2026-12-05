@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>038 · Usûl — Külliyat</title>
+<meta name="description" content="k vuruşu n zamana olabildiğince eşit dağıtmak: E(k,n). İçten dışa E(3,8), E(4,9), E(5,8), E(7,12); en dıştaki çember sizin.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&amp;family=IBM+Plex+Mono:wght@400&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400&amp;family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;1,400&amp;family=Noto+Serif:ital,wght@0,400;1,400&amp;display=swap" rel="stylesheet">
+<style>
+:root{--wall:#E8E6E1;--ink:#1C1B19;--soft:#5E5A53;--line:#C9C5BC}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--wall);color:var(--ink);font-family:"EB Garamond",Georgia,serif}
+a{color:inherit}
+.top{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:22px clamp(16px,4vw,56px);font-family:"IBM Plex Mono",monospace;font-size:12.5px;letter-spacing:.04em}
+.top a{text-decoration:none}.top a:hover{text-decoration:underline}
+.mono{font-family:"IBM Plex Mono",monospace}
+
+.stage{padding:8px clamp(16px,4vw,56px) 0}
+.frame{width:100%;max-width:900px;margin:0 auto;overflow:hidden;box-shadow:0 1px 2px rgba(0,0,0,.12),0 12px 40px rgba(0,0,0,.14)}
+.art{width:900px;height:900px;transform-origin:0 0}
+.ctl{max-width:900px;margin:18px auto 0;display:flex;flex-wrap:wrap;gap:14px 28px;align-items:center;font-family:"IBM Plex Mono",monospace;font-size:12.5px;color:var(--ink)}
+.ctl label{display:flex;align-items:center;gap:10px;min-height:44px}
+.ctl input[type=range]{width:min(260px,60vw);accent-color:#1C1B19}
+.ctl select,.ctl input[type=number]{font:inherit;padding:8px 10px;min-height:44px;border:1px solid var(--line);background:#F1EFEA;color:var(--ink)}
+.ctl output{min-width:6ch;color:var(--soft)}
+.cap{max-width:760px;margin:0 auto;padding:40px clamp(16px,4vw,56px) 24px}
+.cap .no{font-family:"IBM Plex Mono",monospace;font-size:12.5px;color:var(--soft);letter-spacing:.06em}
+.cap h1{font-weight:500;font-size:clamp(30px,4vw,44px);line-height:1.1;margin:8px 0 6px}
+.cap .tur{font-style:italic;font-size:19px;color:var(--soft);margin:0}
+.cap .tez{font-size:21px;line-height:1.45;margin:22px 0 0}
+.cap .k{font-family:"IBM Plex Mono",monospace;font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--soft);margin:34px 0 10px}
+.cap .b{font-size:19px;line-height:1.5;margin:0 0 12px}
+.cap .b.sp{color:var(--soft)}
+.cap .m{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.08em;margin-right:8px;font-style:normal;white-space:nowrap}
+.cap .live{font-family:"IBM Plex Mono",monospace;font-size:13px;color:#8F3517;margin:0 0 12px}
+.cap .lej{font-family:"IBM Plex Mono",monospace;font-size:12px;color:var(--soft);line-height:1.8;margin-top:22px}
+.full{display:block;margin:14px auto 0;font-family:"IBM Plex Mono",monospace;font-size:12.5px;background:none;border:1px solid var(--line);color:var(--ink);padding:10px 14px;min-height:44px;cursor:pointer}
+.frame.big{overflow:auto;height:auto!important;max-height:85vh}
+.nav{max-width:760px;margin:0 auto;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:24px clamp(16px,4vw,56px) 56px;font-family:"IBM Plex Mono",monospace;font-size:12.5px;border-top:1px solid var(--line)}
+.nav a{text-decoration:none}.nav a:hover{text-decoration:underline}
+</style>
+</head>
+<body>
+<header class="top"><a href="../index.html">Külliyat</a><span>038 / 040</span></header>
+<main>
+<div class="stage"><div class="frame" id="frame"><div class="art" id="art" style="background:#E7E2D7">
+<svg width="900" height="900" viewBox="0 0 900 900" role="img" aria-label="İç içe beş çember; her birinde eşit aralıklı vuruş yerleri ve aralarına olabildiğince eşit dağıtılmış vurgular, vurguları birleştiren çokgenler">
+      <path data-tpl-d="{{rings}}" stroke="#CFC8B9" stroke-width="1" fill="none"></path>
+      <path data-tpl-d="{{polys}}" stroke="#1C1B19" stroke-width="1.2" stroke-opacity="0.75" fill="#1C1B19" fill-opacity="0.04" stroke-linejoin="round"></path>
+      <path data-tpl-d="{{rests}}" fill="#E7E2D7" stroke="#8A847A" stroke-width="1"></path>
+      <path data-tpl-d="{{hits}}" fill="#1C1B19"></path>
+      <path data-tpl-d="{{livePoly}}" data-tpl-stroke="{{accent}}" stroke-width="2" data-tpl-fill="{{accent}}" fill-opacity="0.07" stroke-linejoin="round"></path>
+      <path data-tpl-d="{{liveRests}}" fill="#E7E2D7" data-tpl-stroke="{{accent}}" stroke-width="1.2"></path>
+      <path data-tpl-d="{{liveHits}}" data-tpl-fill="{{accent}}"></path>
+      <path d="M450 44V62" stroke="#1C1B19" stroke-width="1.5"></path>
+      <text x="450" y="140" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="11" fill="#5A564E">E(7,12)</text>
+      <text x="450" y="210" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="11" fill="#5A564E">E(5,8)</text>
+      <text x="450" y="275" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="11" fill="#5A564E">E(4,9)</text>
+      <text x="450" y="340" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="11" fill="#5A564E">E(3,8)</text>
+    </svg>
+</div></div>
+<button class="full" id="full" type="button" aria-pressed="false">tam boyutta gör</button>
+<div class="ctl"><label for="c-k">k <input type="range" id="c-k" data-prop="k" min="1" max="24" step="1" value="7"><output id="o-k">7</output></label><label for="c-n">n <input type="range" id="c-n" data-prop="n" min="2" max="32" step="1" value="16"><output id="o-n">16</output></label><label for="c-rot">döndürme <input type="range" id="c-rot" data-prop="rot" min="0" max="31" step="1" value="0"><output id="o-rot">0</output></label></div>
+</div>
+<div class="cap">
+<div class="no">038 · 900 × 900 · Eşikler VIII / X</div>
+<h1>Usûl</h1>
+<p class="tur">Öklid ritimleri E(k,n), iç içe çemberler</p>
+<p class="tez">k vuruşu n zamana olabildiğince eşit dağıtmak: E(k,n). İçten dışa E(3,8), E(4,9), E(5,8), E(7,12); en dıştaki çember sizin.</p>
+<p class="lej">■ kesin — ispatlanmış ya da ölçülmüş<br>◆ makul — literatürde dayanağı olan yorum<br>○ spekülatif — önerilmiş, sınanmamış okuma</p>
+<p class="k">Gözlem — yalnızca görünen</p>
+<p class="b">İç içe çemberler; her birinin üzerinde eşit aralıklı noktalar, bir kısmı dolu. Dolu noktaları birleştiren çokgenler hiçbir zaman düzgün değil ama hiçbiri de belirgin biçimde çarpık değil. Her çemberin tepesi, döngünün ilk zamanı.</p>
+<p class="live">dış çember: E(<span data-t="k"></span>,<span data-t="n"></span>) · aralıklar <span data-t="gaps"></span></p>
+<p class="k">Yapı</p>
+<p class="b"><span class="m">■ KESİN</span>Toussaint (2005) gösterdi ki Öklid’in en büyük ortak bölen algoritmasının bir biçimi (Bjorklund algoritması) dünyanın pek çok geleneksel ritmini üretir: E(3,8) = 3+3+2 (tresillo), E(5,8) = 2+1+2+1+2 (cinquillo). E(4,9)’un bir döndürmesi 2+2+2+3, yani 9/8’lik aksak usûlün iskeleti.</p>
+<p class="b"><span class="m">■ KESİN</span>Aynı algoritma Bjorklund’un (2003) Spallation Neutron Source hızlandırıcısında zamanlama darbelerini dağıtmak için yazdığı algoritmadır. Clough ve Douthett (1991): bu kümeler “en eşit” kümelerdir; 12 perdeden 7’sini en eşit seçmek diyatonik diziyi verir. E(7,12) halkası hem bir zil kalıbı hem de majör dizinin perde düzenidir.</p>
+<p class="k">Olası okumalar</p>
+<p class="b"><span class="m">◆ MAKUL</span>Birbirinden bağımsız kültürlerin aynı kalıplara varması, ortak bir kökene değil, basit bir ölçütün (eşitliğe en yakın dağılım) çekiciliğine işaret edebilir; Toussaint de bu yönde düşünür.</p>
+<p class="b sp"><span class="m">○ SPEKÜLATİF</span>Aksak, “topal” demektir; ama bu tabloya göre topallık, eşitliğin tam sayılarda mümkün olan en iyi hâlidir. Kusur sanılan şey bölünemezliğin dürüst kaydı olabilir.</p>
+<p class="k">Size kalan</p>
+<p class="b">Görselin altındaki kaydırıcılarla k ile n’yi değiştirin, döndürmeyi kaydırın. Aynı kalıbın hangi döndürmesi size “başka bir usûl” gibi geliyor? Bir ritmi tanımlayan şey vuruşların kümesi mi, yoksa ilk zamanın nereye konduğu mu?</p>
+</div>
+</main>
+<nav class="nav" aria-label="Eserler arasında gezinme"><a href="ebced.html">← 037 · Ebced</a><a href="yalanci.html">039 · Yalancının Makinesi →</a></nav>
+<script>
+(function(){var f=document.getElementById('frame'),a=document.getElementById('art'),W=900,H=900;
+var b=document.getElementById('full'),big=false;
+function fit(){if(big){a.style.transform='none';f.style.height='';return;}var s=Math.min(1,f.clientWidth/W);a.style.transform='scale('+s+')';f.style.height=(H*s)+'px';b.hidden=s>=0.999;}
+b.addEventListener('click',function(){big=!big;f.classList.toggle('big',big);b.setAttribute('aria-pressed',big);b.textContent=big?'sığdır':'tam boyutta gör';fit();});
+fit();addEventListener('resize',fit);})();
+</script>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i);};
+function set(id,attr,v){var e=$(id);if(e)e.setAttribute(attr,v);}
+function txt(cls,v){var es=document.querySelectorAll('.'+cls);for(var i=0;i<es.length;i++)es[i].textContent=v;}
+
+class DCLogic{constructor(p){this.props=p||{};this.state={};}setState(o){Object.assign(this.state,o);RENDER();}}
+
+class Component extends DCLogic {
+  renderVals() {
+    const C = 450, T = 2 * Math.PI, H = Math.PI / 2;
+    const n = Math.min(32, Math.max(2, Number(this.props.n ?? 16) | 0));
+    const k = Math.min(n, Math.max(1, Number(this.props.k ?? 7) | 0));
+    const rot = ((Number(this.props.rot ?? 0) | 0) % n + n) % n;
+    const pat = (k, n, r) => { const p = []; for (let i = 0; i < n; i++) p.push(((((i + r) % n) * k) % n) < k); return p; };
+    const pt = (i, n, rad) => { const a = T * i / n - H; return [C + rad * Math.cos(a), C + rad * Math.sin(a)]; };
+    const dot = (x, y, s) => 'M' + (x - s).toFixed(1) + ' ' + y.toFixed(1) + 'a' + s + ' ' + s + ' 0 1 0 ' + (2 * s) + ' 0a' + s + ' ' + s + ' 0 1 0 ' + (-2 * s) + ' 0';
+    const ring = (rad) => 'M' + (C - rad) + ' ' + C + 'a' + rad + ' ' + rad + ' 0 1 0 ' + (2 * rad) + ' 0a' + rad + ' ' + rad + ' 0 1 0 ' + (-2 * rad) + ' 0';
+    const build = (p, rad, s) => {
+      let poly = '', hits = '', rests = '', first = true;
+      p.forEach((on, i) => {
+        const q = pt(i, p.length, rad);
+        if (on) { poly += (first ? 'M' : 'L') + q[0].toFixed(1) + ' ' + q[1].toFixed(1); first = false; hits += dot(q[0], q[1], s); }
+        else rests += dot(q[0], q[1], s * 0.6);
+      });
+      return { poly: poly + (poly ? 'Z' : ''), hits: hits, rests: rests };
+    };
+    const fixed = [[7, 12, 336, 0], [5, 8, 266, 0], [4, 9, 201, 0], [3, 8, 136, 0]];
+    let rings = ring(400), polys = '', hits = '', rests = '';
+    for (const f of fixed) { rings += ring(f[2]); const b = build(pat(f[0], f[1], f[3]), f[2], 5); polys += b.poly; hits += b.hits; rests += b.rests; }
+    const lp = pat(k, n, rot);
+    const live = build(lp, 400, 7.5);
+    const on = []; lp.forEach((v, i) => { if (v) on.push(i); });
+    const gaps = on.map((v, i) => ((on[(i + 1) % on.length] - v + n) % n) || n).join('+');
+    return {
+      rings: rings, polys: polys, hits: hits, rests: rests,
+      livePoly: live.poly, liveHits: live.hits, liveRests: live.rests,
+      k: k, n: n, gaps: gaps,
+      accent: this.props.accent ?? '#2B4C7E'
+    };
+  }
+}
+
+var comp=new Component({});
+function get(V,path){return path.split('.').reduce(function(o,k){return o==null?o:o[k];},V);}
+function fill(t,V){return t.replace(/\{\{\s*([\w.]+)\s*\}\}/g,function(_,k){var v=get(V,k);return v==null?'':v;});}
+function RENDER(){var V=comp.renderVals();
+document.querySelectorAll('*').forEach(function(el){for(var i=0;i<el.attributes.length;i++){var a=el.attributes[i];if(a.name.indexOf('data-tpl-')===0){var n=a.name.slice(9),v=fill(a.value,V);if(n==='value'){if(el.value!==v)el.value=v;}else el.setAttribute(n,v);}}});
+document.querySelectorAll('[data-t]').forEach(function(el){var v=get(V,el.getAttribute('data-t'));el.textContent=v==null?'':v;});
+if(window.EXTRA)EXTRA(V);}
+document.querySelectorAll('[data-prop]').forEach(function(inp){var p=inp.getAttribute('data-prop');comp.props[p]=Number(inp.value);
+inp.addEventListener('input',function(){comp.props[p]=Number(inp.value);var o=document.getElementById('o-'+p);if(o)o.textContent=inp.value;RENDER();});});
+
+RENDER();
+
+})();
+</script>
+</body>
+</html>

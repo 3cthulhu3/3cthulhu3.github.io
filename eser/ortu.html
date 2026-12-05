@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>040 · Örtü — Külliyat</title>
+<meta name="description" content="N gözcü, uydurma bir risk alanı (üç Gauss tepesi) üzerinde yerini arıyor. Her adımda her gözcü, kendine en yakın bölgenin yoğunlukla ağırlıklı ağırlık merkezine yürür.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&amp;family=IBM+Plex+Mono:wght@400&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400&amp;family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;1,400&amp;family=Noto+Serif:ital,wght@0,400;1,400&amp;display=swap" rel="stylesheet">
+<style>
+:root{--wall:#E8E6E1;--ink:#1C1B19;--soft:#5E5A53;--line:#C9C5BC}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--wall);color:var(--ink);font-family:"EB Garamond",Georgia,serif}
+a{color:inherit}
+.top{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:22px clamp(16px,4vw,56px);font-family:"IBM Plex Mono",monospace;font-size:12.5px;letter-spacing:.04em}
+.top a{text-decoration:none}.top a:hover{text-decoration:underline}
+.mono{font-family:"IBM Plex Mono",monospace}
+
+.stage{padding:8px clamp(16px,4vw,56px) 0}
+.frame{width:100%;max-width:900px;margin:0 auto;overflow:hidden;box-shadow:0 1px 2px rgba(0,0,0,.12),0 12px 40px rgba(0,0,0,.14)}
+.art{width:900px;height:900px;transform-origin:0 0}
+.ctl{max-width:900px;margin:18px auto 0;display:flex;flex-wrap:wrap;gap:14px 28px;align-items:center;font-family:"IBM Plex Mono",monospace;font-size:12.5px;color:var(--ink)}
+.ctl label{display:flex;align-items:center;gap:10px;min-height:44px}
+.ctl input[type=range]{width:min(260px,60vw);accent-color:#1C1B19}
+.ctl select,.ctl input[type=number]{font:inherit;padding:8px 10px;min-height:44px;border:1px solid var(--line);background:#F1EFEA;color:var(--ink)}
+.ctl output{min-width:6ch;color:var(--soft)}
+.cap{max-width:760px;margin:0 auto;padding:40px clamp(16px,4vw,56px) 24px}
+.cap .no{font-family:"IBM Plex Mono",monospace;font-size:12.5px;color:var(--soft);letter-spacing:.06em}
+.cap h1{font-weight:500;font-size:clamp(30px,4vw,44px);line-height:1.1;margin:8px 0 6px}
+.cap .tur{font-style:italic;font-size:19px;color:var(--soft);margin:0}
+.cap .tez{font-size:21px;line-height:1.45;margin:22px 0 0}
+.cap .k{font-family:"IBM Plex Mono",monospace;font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--soft);margin:34px 0 10px}
+.cap .b{font-size:19px;line-height:1.5;margin:0 0 12px}
+.cap .b.sp{color:var(--soft)}
+.cap .m{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.08em;margin-right:8px;font-style:normal;white-space:nowrap}
+.cap .live{font-family:"IBM Plex Mono",monospace;font-size:13px;color:#8F3517;margin:0 0 12px}
+.cap .lej{font-family:"IBM Plex Mono",monospace;font-size:12px;color:var(--soft);line-height:1.8;margin-top:22px}
+.full{display:block;margin:14px auto 0;font-family:"IBM Plex Mono",monospace;font-size:12.5px;background:none;border:1px solid var(--line);color:var(--ink);padding:10px 14px;min-height:44px;cursor:pointer}
+.frame.big{overflow:auto;height:auto!important;max-height:85vh}
+.nav{max-width:760px;margin:0 auto;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:24px clamp(16px,4vw,56px) 56px;font-family:"IBM Plex Mono",monospace;font-size:12.5px;border-top:1px solid var(--line)}
+.nav a{text-decoration:none}.nav a:hover{text-decoration:underline}
+</style>
+</head>
+<body>
+<header class="top"><a href="../index.html">Külliyat</a><span>040 / 040</span></header>
+<main>
+<div class="stage"><div class="frame" id="frame"><div class="art" id="art" style="background:#E7E2D7">
+<svg width="900" height="900" viewBox="0 0 90 90" role="img" aria-label="Gri tonlu bir yoğunluk alanı üzerinde, ince sınırlarla ayrılmış hücreler; her hücrede bir nokta ve o noktanın geldiği yolu gösteren iz">
+      <path data-tpl-d="{{d0}}" fill="#ECE7DD" shape-rendering="crispEdges"></path>
+      <path data-tpl-d="{{d1}}" fill="#DCD5C7" shape-rendering="crispEdges"></path>
+      <path data-tpl-d="{{d2}}" fill="#C8BFAE" shape-rendering="crispEdges"></path>
+      <path data-tpl-d="{{d3}}" fill="#B0A592" shape-rendering="crispEdges"></path>
+      <path data-tpl-d="{{d4}}" fill="#958A77" shape-rendering="crispEdges"></path>
+      <path data-tpl-d="{{d5}}" fill="#7A6F5E" shape-rendering="crispEdges"></path>
+      <path data-tpl-d="{{walls}}" stroke="#1C1B19" stroke-width="0.22" fill="none" stroke-linecap="square"></path>
+      <path data-tpl-d="{{trails}}" data-tpl-stroke="{{ember}}" stroke-width="0.18" stroke-opacity="0.8" fill="none" stroke-linejoin="round"></path>
+      <path data-tpl-d="{{starts}}" fill="none" data-tpl-stroke="{{ember}}" stroke-width="0.15"></path>
+      <path data-tpl-d="{{sites}}" data-tpl-fill="{{ember}}"></path>
+    </svg>
+</div></div>
+<button class="full" id="full" type="button" aria-pressed="false">tam boyutta gör</button>
+<div class="ctl"><label for="c-n">N <input type="range" id="c-n" data-prop="n" min="3" max="40" step="1" value="16"><output id="o-n">16</output></label><label for="c-iters">adım <input type="range" id="c-iters" data-prop="iters" min="0" max="40" step="1" value="20"><output id="o-iters">20</output></label><label for="c-seed">tohum <input type="number" id="c-seed" data-prop="seed" min="1" max="9999" value="7" style="width:6em"></label></div>
+</div>
+<div class="cap">
+<div class="no">040 · 900 × 900 · Eşikler X / X</div>
+<h1>Örtü</h1>
+<p class="tur">Lloyd algoritması, ağırlıklı merkezî Voronoi</p>
+<p class="tez">N gözcü, uydurma bir risk alanı (üç Gauss tepesi) üzerinde yerini arıyor. Her adımda her gözcü, kendine en yakın bölgenin yoğunlukla ağırlıklı ağırlık merkezine yürür.</p>
+<p class="lej">■ kesin — ispatlanmış ya da ölçülmüş<br>◆ makul — literatürde dayanağı olan yorum<br>○ spekülatif — önerilmiş, sınanmamış okuma</p>
+<p class="k">Gözlem — yalnızca görünen</p>
+<p class="b">Gri tonlar bir yoğunluk alanı; koyu yerler yüksek. Üstünde ince çizgilerle ayrılmış hücreler, her birinde kızıl bir nokta ve küçük bir halkadan o noktaya uzanan iz. Koyu bölgelerde hücreler sıklaşıyor, açık bölgelerde genişliyor; iç hücreler kabaca altı kenarlı görünüyor.</p>
+<p class="live">N = <span data-t="n"></span> · <span data-t="it"></span> adım · enerji / başlangıç = %<span data-t="eRatio"></span></p>
+<p class="k">Yapı</p>
+<p class="b"><span class="m">■ KESİN</span>Bu Lloyd algoritmasıdır (1957’de yazıldı, 1982’de yayımlandı). Her adımda nicemleme enerjisi Σ φ·d² artmaz; varılan yer bir merkezî Voronoi mozaiğidir, ama genelde yalnızca yerel bir en iyidir. Cortés, Martínez, Karataş ve Bullo (2004) bunu, her aracın yalnızca komşularını bildiği dağıtık bir kontrol yasasına çevirdi. Düzlemde, nokta sayısı büyüdükçe ve yoğunluk düzgünleştikçe en iyi hücreler altıgene yaklaşır (Fejes Tóth; Newman 1982).</p>
+<p class="b"><span class="m">■ KESİN</span>Hücreler burada 90 × 90’lık bir ızgarada hesaplandı; sınırların basamaklı görünmesi algoritmanın değil, bu ayrıklaştırmanın izidir.</p>
+<p class="k">Olası okumalar</p>
+<p class="b"><span class="m">◆ MAKUL</span>Bir gözetleme filosunun yerleşimi, sinyal işlemedeki nicemlemeyle aynı matematiği taşır: “nerede durmalıyım” sorusu, “bu sinyali hangi seviyelerle temsil etmeliyim” sorusunun geometrik eşidir.</p>
+<p class="b sp"><span class="m">○ SPEKÜLATİF</span>Sınırlar burada çizilmiyor, bulunuyor: her hücre komşuların konumunun bir yan ürünü. Önce sınır çizip sonra dolduran düzenlerle bu düzen arasındaki fark, toprak ve yetki kavramları için ne söyler?</p>
+<p class="k">Size kalan</p>
+<p class="b">Görselin altındaki kaydırıcıyla adım sayısını sıfırdan yukarı çıkarın: hücreler hangi adımda “yerine oturuyor”? Tohumu değiştirin: aynı alan, başka bir son durum. En iyinin birden fazla olması bir kusur mu, yoksa seçme özgürlüğü mü?</p>
+</div>
+</main>
+<nav class="nav" aria-label="Eserler arasında gezinme"><a href="yalanci.html">← 039 · Yalancının Makinesi</a><span></span></nav>
+<script>
+(function(){var f=document.getElementById('frame'),a=document.getElementById('art'),W=900,H=900;
+var b=document.getElementById('full'),big=false;
+function fit(){if(big){a.style.transform='none';f.style.height='';return;}var s=Math.min(1,f.clientWidth/W);a.style.transform='scale('+s+')';f.style.height=(H*s)+'px';b.hidden=s>=0.999;}
+b.addEventListener('click',function(){big=!big;f.classList.toggle('big',big);b.setAttribute('aria-pressed',big);b.textContent=big?'sığdır':'tam boyutta gör';fit();});
+fit();addEventListener('resize',fit);})();
+</script>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i);};
+function set(id,attr,v){var e=$(id);if(e)e.setAttribute(attr,v);}
+function txt(cls,v){var es=document.querySelectorAll('.'+cls);for(var i=0;i<es.length;i++)es[i].textContent=v;}
+
+class DCLogic{constructor(p){this.props=p||{};this.state={};}setState(o){Object.assign(this.state,o);RENDER();}}
+
+class Component extends DCLogic {
+  renderVals() {
+    const G = 90;
+    const n = Math.min(40, Math.max(3, Number(this.props.n ?? 16) | 0));
+    const iters = Math.min(40, Math.max(0, Number(this.props.iters ?? 20) | 0));
+    let s = (Number(this.props.seed ?? 7) | 0) >>> 0;
+    const rnd = () => { s = (s + 0x6D2B79F5) >>> 0; let t = s; t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
+    const hills = [[22, 26, 11, 1.0], [62, 58, 15, 0.85], [70, 18, 8, 0.6]];
+    const phi = new Float64Array(G * G);
+    for (let y = 0; y < G; y++) for (let x = 0; x < G; x++) {
+      let v = 0.08;
+      for (const h of hills) { const dx = x + 0.5 - h[0], dy = y + 0.5 - h[1]; v += h[3] * Math.exp(-(dx * dx + dy * dy) / (2 * h[2] * h[2])); }
+      phi[y * G + x] = v;
+    }
+    let sites = [];
+    for (let i = 0; i < n; i++) sites.push([4 + rnd() * 30, 4 + rnd() * 30]);
+    const hist = sites.map((p) => [p.slice()]);
+    const own = new Int32Array(G * G);
+    const assign = () => {
+      let E = 0;
+      for (let y = 0; y < G; y++) for (let x = 0; x < G; x++) {
+        let best = 0, bd = 1e18;
+        for (let i = 0; i < sites.length; i++) { const dx = x + 0.5 - sites[i][0], dy = y + 0.5 - sites[i][1], d = dx * dx + dy * dy; if (d < bd) { bd = d; best = i; } }
+        own[y * G + x] = best; E += phi[y * G + x] * bd;
+      }
+      return E;
+    };
+    const E0 = assign();
+    let E = E0;
+    for (let it = 0; it < iters; it++) {
+      const sx = new Float64Array(n), sy = new Float64Array(n), sw = new Float64Array(n);
+      for (let y = 0; y < G; y++) for (let x = 0; x < G; x++) { const o = own[y * G + x], w = phi[y * G + x]; sx[o] += w * (x + 0.5); sy[o] += w * (y + 0.5); sw[o] += w; }
+      sites = sites.map((p, i) => sw[i] > 0 ? [sx[i] / sw[i], sy[i] / sw[i]] : p);
+      sites.forEach((p, i) => hist[i].push(p.slice()));
+      E = assign();
+    }
+    let mx = 0; for (let i = 0; i < G * G; i++) if (phi[i] > mx) mx = phi[i];
+    const bands = ['', '', '', '', '', ''];
+    for (let y = 0; y < G; y++) {
+      let x = 0;
+      while (x < G) {
+        const b = Math.min(5, Math.floor(phi[y * G + x] / mx * 6));
+        const x0 = x;
+        while (x < G && Math.min(5, Math.floor(phi[y * G + x] / mx * 6)) === b) x++;
+        bands[b] += 'M' + x0 + ' ' + y + 'h' + (x - x0) + 'v1h-' + (x - x0) + 'z';
+      }
+    }
+    let walls = '';
+    for (let y = 0; y < G; y++) for (let x = 0; x < G; x++) {
+      const o = own[y * G + x];
+      if (x + 1 < G && own[y * G + x + 1] !== o) walls += 'M' + (x + 1) + ' ' + y + 'v1';
+      if (y + 1 < G && own[(y + 1) * G + x] !== o) walls += 'M' + x + ' ' + (y + 1) + 'h1';
+    }
+    const f = (v) => v.toFixed(2);
+    let trails = '', starts = '', dots = '';
+    hist.forEach((h) => {
+      trails += h.map((p, j) => (j ? 'L' : 'M') + f(p[0]) + ' ' + f(p[1])).join('');
+      starts += 'M' + f(h[0][0] - 0.6) + ' ' + f(h[0][1]) + 'a0.6 0.6 0 1 0 1.2 0a0.6 0.6 0 1 0 -1.2 0';
+    });
+    sites.forEach((p) => { dots += 'M' + f(p[0] - 0.9) + ' ' + f(p[1]) + 'a0.9 0.9 0 1 0 1.8 0a0.9 0.9 0 1 0 -1.8 0'; });
+    return {
+      d0: bands[0], d1: bands[1], d2: bands[2], d3: bands[3], d4: bands[4], d5: bands[5],
+      walls: walls, trails: trails, starts: starts, sites: dots,
+      n: n, it: iters, eRatio: (100 * E / E0).toFixed(1).replace('.', ','),
+      ember: this.props.ember ?? '#A8401C'
+    };
+  }
+}
+
+var comp=new Component({});
+function get(V,path){return path.split('.').reduce(function(o,k){return o==null?o:o[k];},V);}
+function fill(t,V){return t.replace(/\{\{\s*([\w.]+)\s*\}\}/g,function(_,k){var v=get(V,k);return v==null?'':v;});}
+function RENDER(){var V=comp.renderVals();
+document.querySelectorAll('*').forEach(function(el){for(var i=0;i<el.attributes.length;i++){var a=el.attributes[i];if(a.name.indexOf('data-tpl-')===0){var n=a.name.slice(9),v=fill(a.value,V);if(n==='value'){if(el.value!==v)el.value=v;}else el.setAttribute(n,v);}}});
+document.querySelectorAll('[data-t]').forEach(function(el){var v=get(V,el.getAttribute('data-t'));el.textContent=v==null?'':v;});
+if(window.EXTRA)EXTRA(V);}
+document.querySelectorAll('[data-prop]').forEach(function(inp){var p=inp.getAttribute('data-prop');comp.props[p]=Number(inp.value);
+inp.addEventListener('input',function(){comp.props[p]=Number(inp.value);var o=document.getElementById('o-'+p);if(o)o.textContent=inp.value;RENDER();});});
+
+RENDER();
+
+})();
+</script>
+</body>
+</html>
