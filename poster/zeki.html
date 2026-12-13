@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>16 · En güzel formül bir limittir — Matematik ve Estetik — Külliyat</title>
+<meta name="description" content="Matematik ve Estetik serisi, poster 16 / 24: En güzel formül bir limittir">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Space+Grotesk:wght@400;500;700&amp;display=swap" rel="stylesheet">
+<style>
+:root{--wall:#E8E6E1;--ink:#1C1B19;--soft:#5E5A53;--line:#C9C5BC}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--wall);color:var(--ink);font-family:"EB Garamond",Georgia,serif}
+a{color:inherit}
+.top{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:22px clamp(16px,4vw,56px);font-family:"IBM Plex Mono",monospace;font-size:12.5px;letter-spacing:.04em}
+.top a{text-decoration:none}.top a:hover{text-decoration:underline}
+.mono{font-family:"IBM Plex Mono",monospace}
+
+.stage{padding:8px clamp(16px,4vw,56px) 0}
+.frame{width:100%;max-width:1080px;margin:0 auto;overflow:hidden;box-shadow:0 1px 2px rgba(0,0,0,.12),0 12px 40px rgba(0,0,0,.14)}
+.art{width:1080px;height:1350px;transform-origin:0 0}
+.cap{max-width:760px;margin:0 auto;padding:40px clamp(16px,4vw,56px) 24px}
+.cap .no{font-family:"IBM Plex Mono",monospace;font-size:12.5px;color:var(--soft);letter-spacing:.06em}
+.cap h1{font-weight:500;font-size:clamp(30px,4vw,44px);line-height:1.1;margin:8px 0 6px}
+.cap .tur{font-style:italic;font-size:19px;color:var(--soft);margin:0}
+.cap .tez{font-size:21px;line-height:1.45;margin:22px 0 0}
+.full{display:block;margin:14px auto 0;font-family:"IBM Plex Mono",monospace;font-size:12.5px;background:none;border:1px solid var(--line);color:var(--ink);padding:10px 14px;min-height:44px;cursor:pointer}
+.frame.big{overflow:auto;height:auto!important;max-height:85vh}
+.nav{max-width:760px;margin:0 auto;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:24px clamp(16px,4vw,56px) 56px;font-family:"IBM Plex Mono",monospace;font-size:12.5px;border-top:1px solid var(--line)}
+.nav a{text-decoration:none}.nav a:hover{text-decoration:underline}
+
+</style>
+</head>
+<body>
+<header class="top"><a href="../index.html#matematik-ve-estetik">Külliyat</a><span>Matematik ve Estetik · 16 / 24</span></header>
+<main>
+<div class="stage"><div class="frame" id="frame"><div class="art" id="art">
+<div style="width: 1080px; height: 1350px; box-sizing: border-box; padding: 72px 80px; display: flex; flex-direction: column; gap: 40px; background: #12110F; color: #EDEAE2; font-family: 'Space Grotesk', system-ui, sans-serif">
+<header style="display: flex; justify-content: space-between; align-items: baseline; gap: 24px; font-family: 'IBM Plex Mono', monospace; font-size: 15px; letter-spacing: 0.12em; color: #A29D92; border-bottom: 1px solid #3A3833; padding-bottom: 18px">
+<span>KÜLLİYYÂT — MATEMATİK VE ESTETİK</span>
+<span>III · ÖLÇÜM · 16 / 24</span>
+</header>
+<div style="flex: 1 1 auto; min-height: 0; display: flex; flex-direction: column; align-items: center; justify-content: center">
+<div style="display: flex; flex-direction: column; align-items: center; gap: 18px">
+<svg viewBox="0 0 700 640" width="700" height="640" role="img" aria-label="Karmaşık düzlemde 1'den başlayan kırık çizgiler; adım sayısı arttıkça birim çemberin üst yarısına yapışıp eksi bire varıyorlar"><path d="M20 600H690M470 20V620" fill="none" stroke="#EDEAE2" stroke-opacity="0.28" stroke-width="1"></path><path d="M640 600L640 597L639.9 594.1L639.8 591.1L639.6 588.1L639.4 585.2L639.1 582.2L638.7 579.3L638.3 576.3L637.9 573.4L637.4 570.5L636.9 567.6L636.3 564.7L635.6 561.8L635 558.9L634.2 556L633.4 553.1L632.6 550.3L631.7 547.5L630.7 544.7L629.7 541.9L628.7 539.1L627.6 536.3L626.5 533.6L625.3 530.9L624.1 528.2L622.8 525.5L621.5 522.8L620.1 520.2L618.7 517.6L617.2 515L615.7 512.4L614.2 509.9L612.6 507.4L610.9 504.9L609.3 502.5L607.5 500.1L605.8 497.7L604 495.3L602.1 493L600.2 490.7L598.3 488.5L596.3 486.2L594.3 484.1L592.3 481.9L590.2 479.8L588.1 477.7L585.9 475.7L583.8 473.7L581.5 471.7L579.3 469.8L577 467.9L574.7 466L572.3 464.2L569.9 462.5L567.5 460.7L565.1 459.1L562.6 457.4L560.1 455.8L557.6 454.3L555 452.8L552.4 451.3L549.8 449.9L547.2 448.5L544.5 447.2L541.8 445.9L539.1 444.7L536.4 443.5L533.7 442.4L530.9 441.3L528.1 440.3L525.3 439.3L522.5 438.3L519.7 437.4L516.9 436.6L514 435.8L511.1 435L508.2 434.4L505.3 433.7L502.4 433.1L499.5 432.6L496.6 432.1L493.7 431.7L490.7 431.3L487.8 430.9L484.8 430.6L481.9 430.4L478.9 430.2L475.9 430.1L473 430L470 430L467 430L464.1 430.1L461.1 430.2L458.1 430.4L455.2 430.6L452.2 430.9L449.3 431.3L446.3 431.7L443.4 432.1L440.5 432.6L437.6 433.1L434.7 433.7L431.8 434.4L428.9 435L426 435.8L423.1 436.6L420.3 437.4L417.5 438.3L414.7 439.3L411.9 440.3L409.1 441.3L406.3 442.4L403.6 443.5L400.9 444.7L398.2 445.9L395.5 447.2L392.8 448.5L390.2 449.9L387.6 451.3L385 452.8L382.4 454.3L379.9 455.8L377.4 457.4L374.9 459.1L372.5 460.7L370.1 462.5L367.7 464.2L365.3 466L363 467.9L360.7 469.8L358.5 471.7L356.2 473.7L354.1 475.7L351.9 477.7L349.8 479.8L347.7 481.9L345.7 484.1L343.7 486.2L341.7 488.5L339.8 490.7L337.9 493L336 495.3L334.2 497.7L332.5 500.1L330.7 502.5L329.1 504.9L327.4 507.4L325.8 509.9L324.3 512.4L322.8 515L321.3 517.6L319.9 520.2L318.5 522.8L317.2 525.5L315.9 528.2L314.7 530.9L313.5 533.6L312.4 536.3L311.3 539.1L310.3 541.9L309.3 544.7L308.3 547.5L307.4 550.3L306.6 553.1L305.8 556L305 558.9L304.4 561.8L303.7 564.7L303.1 567.6L302.6 570.5L302.1 573.4L301.7 576.3L301.3 579.3L300.9 582.2L300.6 585.2L300.4 588.1L300.2 591.1L300.1 594.1L300 597L300 600" fill="none" stroke="#EDEAE2" stroke-opacity="0.5" stroke-width="1" stroke-dasharray="4 5"></path><path d="M640 600L640 65.9" fill="none" stroke="#EDEAE2" stroke-opacity="0.3" stroke-width="1.4"></path><path d="M640 600L640 333L220.5 65.9" fill="none" stroke="#EDEAE2" stroke-opacity="0.45" stroke-width="1.4"></path><path d="M640 600L640 466.5L535.1 333L325.4 281.8L75.5 395.4" fill="none" stroke="#EDEAE2" stroke-opacity="0.6" stroke-width="1.4"></path><path d="M640 600L640 533.2L613.8 466.5L561.4 410L486.7 374.1L398.1 367.6L306.8 395.8L226.6 459.9L171.6 555.5" fill="none" stroke="#EDEAE2" stroke-opacity="0.75" stroke-width="1.4"></path><path d="M640 600L640 566.6L633.4 533.2L620.3 501.1L600.9 471.6L575.7 445.9L545.5 425.2L511.1 410.3L473.9 402.3L435.1 401.5L396.1 408.4L358.5 422.9L323.7 444.8L293.2 473.5L268.4 508.2L250.3 547.8L240.1 590.9" fill="none" stroke="#EDEAE2" stroke-opacity="0.9" stroke-width="1.4"></path><path d="M640 600L640 591.7L639.6 583.3L638.8 575L637.5 566.7L635.9 558.5L633.9 550.3L631.4 542.3L628.6 534.4L625.4 526.6L621.8 519L617.8 511.5L613.5 504.2L608.8 497.2L603.7 490.4L598.3 483.8L592.6 477.5L586.6 471.5L580.3 465.8L573.7 460.4L566.9 455.3L559.8 450.5L552.4 446.1L544.9 442.1L537.1 438.4L529.2 435.1L521.1 432.2L512.9 429.7L504.5 427.6L496 425.9L487.5 424.6L478.9 423.8L470.2 423.3L461.6 423.3L452.9 423.7L444.2 424.6L435.6 425.8L427.1 427.5L418.6 429.6L410.2 432.2L402 435.1L393.9 438.4L386 442.2L378.2 446.3L370.7 450.8L363.4 455.7L356.3 460.9L349.4 466.5L342.9 472.4L336.6 478.6L330.7 485.2L325 492L319.7 499.1L314.8 506.5L310.2 514.1L306 522L302.1 530L298.7 538.3L295.7 546.7L293.1 555.2L290.9 563.9L289.1 572.7L287.8 581.6L286.9 590.5L286.4 599.5" fill="none" stroke="#F0603A" stroke-width="2.2"></path><path d="M637 65.9a3 3 0 1 0 6 0a3 3 0 1 0 -6 0M217.5 65.9a3 3 0 1 0 6 0a3 3 0 1 0 -6 0M72.5 395.4a3 3 0 1 0 6 0a3 3 0 1 0 -6 0M168.6 555.5a3 3 0 1 0 6 0a3 3 0 1 0 -6 0M237.1 590.9a3 3 0 1 0 6 0a3 3 0 1 0 -6 0" fill="#EDEAE2"></path><path d="M294 600a6 6 0 1 0 12 0a6 6 0 1 0 -12 0" fill="#F0603A"></path><text x="286" y="630" fill="#F0603A" font-family="IBM Plex Mono, monospace" font-size="18">−1</text><text x="635" y="630" fill="#EDEAE2" font-family="IBM Plex Mono, monospace" font-size="18">1</text></svg>
+<div style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #A29D92">zₖ = (1 + iπ/n)ᵏ, k = 0 … n · n = 1, 2, 4, 8, 16, 64 · son nokta n = 64 için −1,080 + 0,003i</div>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 18px">
+<h1 style="margin: 0; font-size: 68px; line-height: 1.02; font-weight: 700; letter-spacing: -0.02em">En güzel formül bir limittir</h1>
+<p style="margin: 0; font-size: 22px; line-height: 1.45; max-width: 900px">Zeki ve arkadaşlarının deneyinde matematikçiler e<sup>iπ</sup> + 1 = 0’ı ortalamada en güzel formül olarak puanladı. Oysa özdeşlik, burada çizilen sürecin son karesidir: 1’den başlayın ve n kez (1 + iπ/n) ile çarpın. n büyüdükçe kırık çizgi birim çembere yapışır ve −1’e varır.</p>
+<p style="margin: 0; font-family: 'IBM Plex Mono', monospace; font-size: 14px; line-height: 1.55; color: #A29D92">S. Zeki, J. P. Romaya, D. M. T. Benincasa &amp; M. F. Atiyah, “The experience of mathematical beauty and its neural correlates”, Frontiers in Human Neuroscience 8 (2014)</p>
+</div>
+</div>
+</div></div>
+<button class="full" id="full" type="button" aria-pressed="false">tam boyutta gör</button></div>
+<div class="cap">
+<div class="no">16 · 1080 × 1350</div>
+<h1>En güzel formül bir limittir</h1>
+<p class="tur">poster · ölçüm tez</p>
+</div>
+</main>
+<nav class="nav" aria-label="Posterler arasında gezinme"><a href="kant.html">← 15 · Bir çember, sayısız problem</a><a href="lucas.html">17 · Toplama bir fraktal örer →</a></nav>
+<script>
+(function(){var f=document.getElementById('frame'),a=document.getElementById('art'),W=1080,H=1350;
+var b=document.getElementById('full'),big=false;
+function fit(){if(big){a.style.transform='none';f.style.height='';return;}var s=Math.min(1,f.clientWidth/W);a.style.transform='scale('+s+')';f.style.height=(H*s)+'px';b.hidden=s>=0.999;}
+b.addEventListener('click',function(){big=!big;f.classList.toggle('big',big);b.setAttribute('aria-pressed',big);b.textContent=big?'sığdır':'tam boyutta gör';fit();});
+fit();addEventListener('resize',fit);})();
+</script>
+</body>
+</html>
